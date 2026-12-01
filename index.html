@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#050505">
+<link rel="icon" type="image/svg+xml" href="/assets/nerv-favicon.svg">
 <meta name="description" content="Patrecokkj — portfólio de desenvolvimento, automação, dashboards e soluções digitais.">
 <title>Patrecokkj // NERV Personal Portfolio</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -249,7 +250,7 @@ a,button,[role="button"],input,select,textarea,.filter,.service,.project-card,.s
 <div class="step"><span class="step-number">03 // EVOLUIR</span><h3>Testar e melhorar</h3><p>Validar o resultado, corrigir falhas e evoluir a ferramenta conforme a necessidade.</p></div>
 </div></section>
 <section class="contact reveal" id="contato"><div><div class="eyebrow">ESTABLISH CONNECTION // 06</div><h2>VAMOS CONSTRUIR<br>ALGO NOVO?</h2><p>Tem uma ideia, um processo para automatizar ou um projeto digital em mente? Abra o formulário e me conte o que precisa.</p><button class="btn red" id="openForm" type="button">ABRIR FORMULÁRIO →</button></div>
-<div class="contact-links"><a href="https://wa.me/?text=Ol%C3%A1%2C%20vim%20pelo%20portf%C3%B3lio%20Patrecokkj." target="_blank" rel="noopener"><span>WHATSAPP</span><span>↗</span></a><a href="https://github.com/PatrecoXD" target="_blank" rel="noopener"><span>GITHUB</span><span>↗</span></a><a href="https://www.linkedin.com/in/patrickvictor1102/" target="_blank" rel="noopener"><span>LINKEDIN</span><span>↗</span></a></div></section>
+<div class="contact-links"><a href="https://wa.me/5561999617428?text=Ol%C3%A1%2C%20vim%20pelo%20portf%C3%B3lio%20Patrecokkj." target="_blank" rel="noopener"><span>WHATSAPP · +55 (61) 99961-7428</span><span>↗</span></a><a href="https://github.com/PatrecoXD" target="_blank" rel="noopener"><span>GITHUB</span><span>↗</span></a><a href="https://www.linkedin.com/in/patrickvictor1102/" target="_blank" rel="noopener"><span>LINKEDIN</span><span>↗</span></a></div></section>
 <section class="panel form-panel" id="formulario"><div class="panel-title"><span class="slashes"></span> FORMULÁRIO DE CONTATO</div><form class="contact-form" id="contactForm">
 <div class="field"><label for="name">Seu nome</label><input id="name" name="name" required placeholder="Como posso te chamar?"></div>
 <div class="field"><label for="reply">Seu contato</label><input id="reply" name="reply" required placeholder="WhatsApp ou e-mail"></div>
@@ -282,7 +283,7 @@ $('#openForm').addEventListener('click',()=>openContact('Novo projeto'));
 $('#contactForm').addEventListener('submit',e=>{
  e.preventDefault();const d=new FormData(e.currentTarget);
  const message=['Olá! Vim pelo portfólio Patrecokkj.','Nome: '+d.get('name'),'Contato: '+d.get('reply'),'Assunto: '+d.get('subject'),'Mensagem: '+d.get('message')].join('\n');
- window.open('https://wa.me/?text='+encodeURIComponent(message),'_blank','noopener');
+ window.open('https://wa.me/5561999617428?text='+encodeURIComponent(message),'_blank','noopener');
 });
 async function github(){
  const count=$('#repo-count'),stars=$('#stars'),forks=$('#forks'),list=$('#repos');
