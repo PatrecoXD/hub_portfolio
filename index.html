@@ -127,7 +127,7 @@ main.wrap>.lower>.github{display:none}
 
 
 /* ORIGINAL IMAGE CROPS FROM THE USER'S REFERENCE SCREENSHOT */
-.hero{background-image:url('assets/reference-hero.svg')!important;background-position:center 45%!important;background-size:cover!important}
+.hero{background-image:url('assets/reference-hero.svg')!important;background-position:right center!important;background-size:auto 100%!important;background-repeat:no-repeat!important}
 .about{background-image:url('assets/reference-portrait.svg')!important;background-size:auto 112%!important;background-position:right center!important}
 .about:before{background:linear-gradient(90deg,#080808 0%,#080808 40%,rgba(8,8,8,.2) 100%)!important}
 .project-image{background-image:url('assets/reference-project.svg')!important;background-position:center!important;background-size:cover!important;filter:grayscale(1)}
@@ -135,6 +135,16 @@ main.wrap>.lower>.panel:first-child{background-image:linear-gradient(90deg,#0808
 .contact{background-image:linear-gradient(90deg,#080808 0%,#080808 39%,rgba(8,8,8,.72) 65%,rgba(8,8,8,.06) 100%),url('assets/reference-contact.svg')!important;background-position:center,right center!important;background-size:cover,auto 100%!important;background-repeat:no-repeat!important}
 @media(max-width:780px){.hero{background-position:60% center!important}.about{background-size:auto 100%!important}.contact{background-position:center,right center!important}}
 @media(max-width:540px){.about{background-size:auto 95%!important}.contact{background-size:cover,auto 85%!important}}
+
+
+/* Crop alignment: keep each screenshot fragment in its original panel */
+.hero{background-position:right center!important;background-size:auto 100%!important;background-repeat:no-repeat!important}
+.about{background-position:right center!important;background-size:auto 100%!important;background-repeat:no-repeat!important}
+.project-image{background-position:center!important;background-size:cover!important}
+main.wrap>.lower>.panel:first-child{background-position:center,right center!important;background-size:cover,auto 100%!important}
+.contact{background-position:center,right center!important;background-size:cover,auto 100%!important}
+@media(max-width:780px){.hero{background-size:auto 100%!important;background-position:right center!important}}
+@media(max-width:540px){.hero{background-size:auto 100%!important;background-position:right center!important}.about{background-size:auto 100%!important}}
 
 </style></head><body>
 <header class="top"><nav class="nav wrap"><a class="brand" href="#inicio"><span class="mark"></span>Patrecokkj</a><div class="navlinks"><a href="#inicio">Início</a><a href="#projetos">Projetos</a><a href="#sistemas">Sistemas</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a></div><span class="online">ONLINE <i></i></span></nav></header>
