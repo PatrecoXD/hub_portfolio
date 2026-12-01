@@ -159,6 +159,22 @@ a,button,[role="button"],input,select,textarea,.filter,.service,.project-card,.s
 .online i{background:var(--nerv-red);box-shadow:0 0 10px var(--nerv-red)}
 .activity{border-left-color:var(--nerv-red)}
 .slashes{background:repeating-linear-gradient(130deg,var(--nerv-red) 0 4px,transparent 4px 7px)}
+/* Continuous vertical scanner on buttons while hovered */
+.btn,.filter,.menu-toggle{position:relative;overflow:hidden;isolation:isolate}
+.btn:after,.filter:after,.menu-toggle:after{
+ content:"";position:absolute;left:0;right:0;top:-45%;height:34%;
+ opacity:0;pointer-events:none;z-index:0;
+ background:linear-gradient(180deg,transparent,rgba(240,120,36,.08) 30%,rgba(215,25,36,.5) 50%,rgba(240,120,36,.12) 72%,transparent);
+ border-bottom:1px solid rgba(240,120,36,.7);
+ box-shadow:0 3px 10px rgba(215,25,36,.18)
+}
+@keyframes nerv-button-scan{0%{transform:translateY(0);opacity:0}8%{opacity:.9}92%{opacity:.9}100%{transform:translateY(430%);opacity:0}}
+@media(hover:hover) and (pointer:fine){
+ .btn:hover:after,.filter:hover:after,.menu-toggle:hover:after{animation:nerv-button-scan 1.65s ease-in-out infinite alternate}
+}
+@media(prefers-reduced-motion:reduce){
+ .btn:hover:after,.filter:hover:after,.menu-toggle:hover:after{animation:none!important;opacity:0!important}
+}
 /* MAGI scan line on cards: subtle and only visible while hovering */
 .project-card:after,.service:after,.stack-item:after,.step:after{
  content:"";position:absolute;left:0;right:0;top:-2px;height:2px;opacity:0;
