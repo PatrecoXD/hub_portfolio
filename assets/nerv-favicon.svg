@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<rect width="64" height="64" rx="10" fill="#080808"/>
+<path d="M32 5 55 18v28L32 59 9 46V18z" fill="none" stroke="#d71924" stroke-width="2.5"/>
+<path d="M32 12 49 22v20L32 52 15 42V22z" fill="#17100b" stroke="#e06a35" stroke-width="1.5"/>
+<path d="M32 17c-8 7-11 14-8 22 2 5 6 8 8 9 2-1 6-4 8-9 3-8 0-15-8-22z" fill="none" stroke="#f0f0f0" stroke-width="2"/>
+<path d="M32 23v22M25 31l7 5 7-5" fill="none" stroke="#d71924" stroke-width="2"/>
+<text x="32" y="61" font-family="Arial,sans-serif" font-size="6" font-weight="700" text-anchor="middle" fill="#fff">NERV</text>
+</svg>
