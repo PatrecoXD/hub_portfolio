@@ -39,18 +39,104 @@
 .contact>div{position:relative;z-index:1}
 @media(max-width:780px){.hero{min-height:410px;background-position:58% center}.hero-copy{width:78%;min-height:410px;padding:48px 6%}.about-content{max-width:68%}.about{background-size:54% auto}}
 @media(max-width:540px){.hero{min-height:390px;background-position:61% center}.hero-copy{width:100%;min-height:390px;padding:42px 20px;background:linear-gradient(90deg,rgba(0,0,0,.65),rgba(0,0,0,.18))}.about{background-position:right bottom;background-size:66% auto}.about-content{max-width:75%}.contact{background-position:65% center}}
+
+/* RECONSTRUÇÃO FIEL DA REFERÊNCIA NERV */
+:root{--bg:#050505;--panel:#080808;--line:#777;--white:#eee;--red:#d71924;--mono:"IBM Plex Mono",monospace;--sans:"IBM Plex Mono",monospace}
+body{background:#050505;font-family:var(--mono);font-size:12px}
+.wrap{width:min(1180px,calc(100% - 28px))}
+.top{background:#050505;border-bottom:1px solid #777}
+.nav{height:54px;font-size:10px;letter-spacing:0}
+.brand{font-size:16px;font-weight:400}
+.mark{width:30px;height:30px}
+.hero{min-height:360px;height:360px;background-position:center 48%;background-size:cover;border-color:#888}
+.hero:before{background:linear-gradient(90deg,#050505 0%,rgba(5,5,5,.96) 28%,rgba(5,5,5,.64) 48%,rgba(5,5,5,.03) 78%),linear-gradient(0deg,rgba(0,0,0,.28),transparent 55%)}
+.hero-copy{width:54%;min-height:360px;padding:38px 3% 34px;justify-content:center}
+.eyebrow{font-size:10px;letter-spacing:.05em}
+.hero h1{font-size:clamp(54px,7vw,76px);letter-spacing:-.07em;margin:12px 0 8px}
+.role{font-size:16px;margin-bottom:16px}
+.intro{font-size:12px;line-height:1.55;max-width:380px;color:#ddd}
+.btn{font-size:10px;padding:9px 12px;border-color:#aaa}
+.btn.red{background:transparent;color:var(--red);border:1px solid var(--red)}
+.status-band{grid-template-columns:1fr 235px;gap:10px;padding:10px 0}
+.panel{background:#070707;border-color:#777;padding:14px}
+.panel-title{font-size:12px;margin-bottom:12px}
+.systems{grid-template-columns:repeat(4,1fr);gap:8px}
+.system{font-size:10px}
+.system small{font-size:9px}
+.activity{border-left:2px solid var(--red)}
+.grid{grid-template-columns:1.2fr .8fr;gap:10px;margin-top:8px}
+.about{min-height:245px;background-size:auto 125%;background-position:right center}
+.about:before{background:linear-gradient(90deg,#080808 0%,#080808 48%,rgba(8,8,8,.2) 100%)}
+.about-content{max-width:55%}
+.about p{font-size:11px;line-height:1.65}
+.service-grid{gap:5px}
+.service{min-height:94px;font-size:10px;border-color:#777}
+.symbol{font-size:23px}
+main.wrap{display:grid;grid-template-columns:1.2fr .8fr;column-gap:10px;row-gap:0;align-content:start}
+main.wrap>.hero,main.wrap>.status-band,main.wrap>.grid,main.wrap>.contact,main.wrap>.footer{grid-column:1/-1}
+main.wrap>.projects{grid-column:1;grid-row:4;margin-top:8px;min-width:0}
+main.wrap>.lower{display:contents}
+main.wrap>.lower>.panel:first-child{grid-column:2;grid-row:4;margin-top:8px;min-height:220px}
+main.wrap>.lower>.github{display:none}
+.project-grid{grid-template-columns:1fr 1fr;gap:7px}
+.feature{grid-template-columns:.7fr 1fr;min-height:165px}
+.project-info{padding:11px}
+.project-info h3{font-size:15px}
+.project-info p{font-size:10px;line-height:1.45}
+.tag{font-size:8px;padding:4px}
+.project-row{padding:10px;font-size:10px}
+.timeline{margin-top:8px;padding-left:18px}
+.event{padding-bottom:13px}
+.event time{font-size:9px}
+.event p{font-size:9px;line-height:1.4}
+.contact{margin-top:8px;padding:18px;grid-template-columns:.85fr 1.15fr;min-height:150px}
+.contact h2{font-size:24px}
+.contact p{font-size:10px}
+.contact-links a{padding:10px 4px;font-size:10px}
+.footer{margin-top:8px;padding:12px 0 18px;font-size:8px}
+.panel,.status-band>.panel,.contact{outline:1px solid #292929;outline-offset:-4px}
+@media(max-width:780px){
+ main.wrap{display:block}
+ .hero{height:390px;min-height:390px;background-position:58% center}
+ .hero-copy{width:72%;min-height:390px;padding:42px 5%}
+ .status-band{grid-template-columns:1fr}
+ .grid{grid-template-columns:1fr}
+ .about{min-height:245px}
+ .projects{margin-top:8px}
+ .lower{display:block}
+ .lower>.panel:first-child{margin-top:8px}
+ .lower>.github{display:none}
+}
+@media(max-width:540px){
+ .wrap{width:calc(100% - 14px)}
+ .nav{height:50px}
+ .brand{font-size:13px}
+ .navlinks{gap:7px}
+ .navlinks a{font-size:7px}
+ .navlinks a:nth-child(3){display:none}
+ .hero{height:365px;min-height:365px;background-position:62% center}
+ .hero-copy{width:100%;min-height:365px;padding:35px 18px;background:linear-gradient(90deg,rgba(0,0,0,.82),rgba(0,0,0,.2))}
+ .hero h1{font-size:53px}
+ .systems{grid-template-columns:1fr 1fr}
+ .about{background-size:auto 100%}
+ .about-content{max-width:74%}
+ .project-grid{grid-template-columns:1fr}
+ .feature{min-height:160px}
+ .contact{grid-template-columns:1fr}
+}
+
 </style></head><body>
-<header class="top"><nav class="nav wrap"><a class="brand" href="#inicio"><span class="mark"></span>Patrecokkj</a><div class="navlinks"><a href="#inicio">Início</a><a href="#projetos">Projetos</a><a href="#sistemas">Sistemas</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a></div><span class="online">ARCHIVE ONLINE <i></i></span></nav></header>
+<header class="top"><nav class="nav wrap"><a class="brand" href="#inicio"><span class="mark"></span>Patrecokkj</a><div class="navlinks"><a href="#inicio">Início</a><a href="#projetos">Projetos</a><a href="#sistemas">Sistemas</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a></div><span class="online">ONLINE <i></i></span></nav></header>
 <main class="wrap">
-<section class="hero" id="inicio"><div class="hero-copy"><div class="eyebrow">NERV <b>///</b> PERSONAL ARCHIVE</div><h1>Patreco<span>kkj</span></h1><p class="role">Desenvolvimento · Automação · Sistemas</p><p class="intro">Transformando processos manuais em ferramentas digitais. Um arquivo de projetos, experimentos e soluções construídas com código.</p><div class="actions"><a class="btn red" href="#projetos">[&gt;] EXPLORAR PROJETOS</a><a class="btn" href="https://github.com/PatrecoXD" target="_blank" rel="noopener">GITHUB ↗</a></div></div><div class="art" aria-hidden="true"></div></section>
-<section class="status-band"><div class="panel"><div class="panel-title"><span class="slashes"></span> STATUS DOS SISTEMAS</div><div class="systems"><div class="system"><i class="dot"></i><span>PatrecoBot<small>EM DESENVOLVIMENTO</small></span></div><div class="system"><i class="dot"></i><span>FluxoPTX<small>EM CONSTRUÇÃO</small></span></div><div class="system"><i class="dot"></i><span>ClipFlow<small>EM DESENVOLVIMENTO</small></span></div><div class="system"><i class="dot"></i><span>QR Fácil<small>PUBLICADO</small></span></div></div></div><aside class="panel activity"><div class="panel-title">ÚLTIMO REGISTRO</div><strong>PERSONAL LOG // 2026</strong><p>Projetos, estudos e atualizações no GitHub.</p></aside></section>
-<div class="grid"><section class="panel about reveal" id="sobre"><div class="about-content"><div class="panel-title"><span class="slashes"></span> SOBRE MIM</div><p>Sou <b>Patrecokkj</b>, desenvolvedor independente de Ibotirama — Bahia. Trabalho com automação, aplicações e integração de ferramentas, unindo experiência em rotinas operacionais com desenvolvimento de software.</p><p>Gosto de transformar tarefas repetitivas em processos mais simples, rastreáveis e eficientes.</p><p class="motto">FOCO. EXPERIMENTO. EVOLUÇÃO.</p></div><div class="face"></div></section>
-<section class="panel reveal" id="sistemas"><div class="panel-title"><span class="slashes"></span> ÁREAS DE ATUAÇÃO</div><div class="service-grid"><div class="service"><span class="symbol">⚙</span>Automação<br>de processos</div><div class="service"><span class="symbol">▤</span>Dashboards<br>e relatórios</div><div class="service"><span class="symbol">⌘</span>Bots e<br>integrações</div><div class="service"><span class="symbol">&lt;/&gt;</span>Desenvolvimento<br>web</div><div class="service"><span class="symbol">▣</span>Ferramentas<br>desktop</div><div class="service"><span class="symbol">◇</span>Projetos<br>personalizados</div></div></section></div>
-<section class="panel projects reveal" id="projetos"><div class="section-head"><div class="panel-title"><span class="slashes"></span> PROJETOS EM DESTAQUE</div><span class="meta">SELECTED WORK // 05</span></div><div class="project-grid"><article class="feature"><div class="project-image"></div><div class="project-info"><h3>PatrecoBot</h3><p>Bot de WhatsApp para automatizar consultas, relatórios e rotinas operacionais, com integrações e painéis de acompanhamento.</p><div class="tags"><span class="tag">NODE.JS</span><span class="tag">PUPPETEER</span><span class="tag">AUTOMAÇÃO</span></div><a class="link" href="https://github.com/PatrecoXD" target="_blank" rel="noopener">VER PERFIL / PROJETO ↗</a></div></article><div class="project-list"><a class="project-row" href="https://clip-flow-ten.vercel.app/" target="_blank" rel="noopener"><span>ClipFlow<small>VÍDEO · WEB APP</small></span><b>›</b></a><a class="project-row" href="https://qrcodegenerate-one.vercel.app/" target="_blank" rel="noopener"><span>QR Fácil<small>UTILITÁRIO · WEB</small></span><b>›</b></a><a class="project-row" href="#contato"><span>FluxoPTX<small>AUTOMAÇÃO · PROJETO SOB CONSULTA</small></span><b>›</b></a><a class="project-row" href="#contato"><span>Gerador AS-BUILT<small>PYTHON · PROJETO SOB CONSULTA</small></span><b>›</b></a></div></div></section>
+<section class="hero" id="inicio"><div class="hero-copy"><div class="eyebrow">NERV. <b>///</b> PERSONAL PORTFOLIO</div><h1>Patrecokkj</h1><p class="role">Desenvolvedor & Entusiasta de Tecnologia</p><p class="intro">Automação, desenvolvimento e soluções digitais para tornar o seu dia mais eficiente.</p><div class="actions"><a class="btn red" href="#projetos">[&gt;] EXPLORE O PORTFÓLIO</a><a class="btn" href="https://github.com/PatrecoXD" target="_blank" rel="noopener">GITHUB ↗</a></div></div><div class="art" aria-hidden="true"></div></section>
+<section class="status-band"><div class="panel"><div class="panel-title"><span class="slashes"></span> STATUS DOS SERVIÇOS</div><div class="systems"><div class="system"><i class="dot"></i><span>PatrecoBot<small>Online</small></span></div><div class="system"><i class="dot"></i><span>FluxoPTX<small>Online</small></span></div><div class="system"><i class="dot"></i><span>ClipFlow<small>EM DESENVOLVIMENTO</small></span></div><div class="system"><i class="dot"></i><span>QR Fácil<small>Online</small></span></div></div></div><aside class="panel activity"><div class="panel-title">ÚLTIMA ATIVIDADE</div><strong>30/11/2026 - 22:48</strong><p>+ADV Executado com sucesso.</p></aside></section>
+<div class="grid"><section class="panel about reveal" id="sobre"><div class="about-content"><div class="panel-title"><span class="slashes"></span> SOBRE MIM</div><p>Olá, me chamo Patrick Victor, e sou desenvolvedor apaixonado por tecnologia, automação e sistemas.</p><p>Sempre buscando aprender, evoluir e criar soluções que realmente façam a diferença.</p><p class="motto">FOCO. EVOLUÇÃO. RESULTADO.</p></div><div class="face"></div></section>
+<section class="panel reveal" id="sistemas"><div class="panel-title"><span class="slashes"></span> SERVIÇOS</div><div class="service-grid"><div class="service"><span class="symbol">⚙</span>Automação<br>de processos</div><div class="service"><span class="symbol">▤</span>Dashboards<br>e relatórios</div><div class="service"><span class="symbol">⌘</span>Bots e<br>integrações</div><div class="service"><span class="symbol">&lt;/&gt;</span>Desenvolvimento<br>web</div><div class="service"><span class="symbol">▣</span>Consultoria<br>Técnica</div><div class="service"><span class="symbol">◇</span>Projetos<br>personalizados</div></div></section></div>
+<section class="panel projects reveal" id="projetos"><div class="section-head"><div class="panel-title"><span class="slashes"></span> PROJETOS EM DESTAQUE</div><span class="meta"> </span></div><div class="project-grid"><article class="feature"><div class="project-image"></div><div class="project-info"><h3>PatrecoBot</h3><p>Bot de WhatsApp para automatizar consultas, relatórios e rotinas operacionais, com integrações e painéis de acompanhamento.</p><div class="tags"><span class="tag">NODE.JS</span><span class="tag">PUPPETEER</span><span class="tag">AUTOMAÇÃO</span></div><a class="link" href="https://github.com/PatrecoXD" target="_blank" rel="noopener">VER PERFIL / PROJETO ↗</a></div></article><div class="project-list"><a class="project-row" href="https://clip-flow-ten.vercel.app/" target="_blank" rel="noopener"><span>ClipFlow<small>VÍDEO · WEB APP</small></span><b>›</b></a><a class="project-row" href="https://qrcodegenerate-one.vercel.app/" target="_blank" rel="noopener"><span>QR Fácil<small>UTILITÁRIO · WEB</small></span><b>›</b></a><a class="project-row" href="#contato"><span>FluxoPTX<small>AUTOMAÇÃO · PROJETO SOB CONSULTA</small></span><b>›</b></a><a class="project-row" href="#contato"><span>Gerador AS-BUILT<small>PYTHON · PROJETO SOB CONSULTA</small></span><b>›</b></a></div></div></section>
 <div class="lower"><section class="panel reveal"><div class="panel-title"><span class="slashes"></span> LINHA DO TEMPO</div><div class="timeline"><div class="event"><time>2026 // AUTOMAÇÃO</time><p>Evolução do PatrecoBot, relatórios e dashboards.</p></div><div class="event"><time>2026 // PRODUTOS</time><p>Desenvolvimento de ClipFlow e FluxoPTX.</p></div><div class="event"><time>2025 // FERRAMENTAS</time><p>Projetos Python para documentação e produtividade.</p></div><div class="event"><time>ONGOING</time><p>Aprendizado contínuo em JavaScript, Python e web.</p></div></div></section>
 <section class="panel github reveal"><div><div class="panel-title"><span class="slashes"></span> GITHUB // LIVE ARCHIVE</div><div class="count" id="repo-count">—</div><p>Repositórios públicos do perfil <b>PatrecoXD</b>. Os dados são carregados da API pública do GitHub.</p><div class="stats"><div><strong id="stars">—</strong>STARS</div><div><strong id="forks">—</strong>FORKS</div></div><div class="repos" id="repos"><div class="repo"><span>CARREGANDO REPOSITÓRIOS...</span><span>SYNC</span></div></div></div><a class="link" href="https://github.com/PatrecoXD" target="_blank" rel="noopener">ABRIR GITHUB ↗</a></section></div>
 <section class="contact reveal" id="contato"><div><div class="eyebrow">ESTABLISH CONNECTION // 06</div><h2>VAMOS CONSTRUIR<br>ALGO NOVO?</h2><p>Tem uma ideia, um processo para automatizar ou um projeto digital em mente? Entre em contato.</p></div><div class="contact-links"><a href="https://github.com/PatrecoXD" target="_blank" rel="noopener"><span>GITHUB</span><span>↗</span></a><a href="https://www.linkedin.com/in/patrickvictor1102/" target="_blank" rel="noopener"><span>LINKEDIN</span><span>↗</span></a><a href="https://www.linkedin.com/in/patrickvictor1102/" target="_blank" rel="noopener"><span>CONTATO VIA LINKEDIN</span><span>↗</span></a></div></section>
-<footer class="footer"><span>© 2026 PATRECOKKJ — PERSONAL ARCHIVE</span><span>IBOTIRAMA · BAHIA · BRAZIL</span><span>BUILT WITH <em>♥</em> AND CODE</span></footer></main>
+<footer class="footer"><span>Patrecokkj © 2026 — Todos os direitos reservados.</span><span>IBOTIRAMA · BAHIA · BRAZIL</span><span>Desenvolvido com <em>♥</em> e muito código. ///</span></footer></main>
 <script>
 const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}}),{threshold:.08});document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
 async function github(){const count=document.getElementById('repo-count'),stars=document.getElementById('stars'),forks=document.getElementById('forks'),list=document.getElementById('repos');try{const res=await fetch('https://api.github.com/users/PatrecoXD/repos?per_page=100&sort=updated');if(!res.ok)throw Error();const repos=(await res.json()).filter(r=>!r.fork);count.textContent=String(repos.length).padStart(2,'0');stars.textContent=repos.reduce((n,r)=>n+r.stargazers_count,0);forks.textContent=repos.reduce((n,r)=>n+r.forks_count,0);list.replaceChildren();repos.slice(0,4).forEach(r=>{const a=document.createElement('a');a.className='repo';a.href=r.html_url;a.target='_blank';a.rel='noopener';const n=document.createElement('span');n.textContent=r.name.toUpperCase();const l=document.createElement('span');l.textContent=r.language||'SOURCE';a.append(n,l);list.append(a)})}catch{count.textContent='—';stars.textContent='—';forks.textContent='—';list.textContent='GITHUB TEMPORARIAMENTE INDISPONÍVEL.'}}github();
