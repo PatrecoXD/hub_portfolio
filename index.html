@@ -140,6 +140,15 @@ body{font-size:16px}
  a,button,.service,.project-card,.system,.stack-item,.step,.repo,.filter{transition:none!important}
 }
 
+
+/* Cursor personalizado — Lança de Longinus */
+:root{
+ --longinus-cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48' viewBox='0 0 48 48'%3E%3Cpath d='M8 41L28 17' stroke='%23e8e8e8' stroke-width='3.2' stroke-linecap='round'/%3E%3Cpath d='M26 19L34 5L32 19L43 13L35 26L26 19Z' fill='%23b80f1d' stroke='%23f0d9d9' stroke-width='1.2' stroke-linejoin='round'/%3E%3Cpath d='M28 17L35 25' stroke='%23f0d9d9' stroke-width='1'/%3E%3Cpath d='M8 41L12 36' stroke='%23b80f1d' stroke-width='2'/%3E%3C/svg%3E");
+}
+html,body{cursor:var(--longinus-cursor) 5 5,auto}
+a,button,[role="button"],input,select,textarea,.filter,.service,.project-card,.system,.repo,.back-top{cursor:var(--longinus-cursor) 5 5,pointer}
+@media(hover:none),(pointer:coarse){html,body,a,button,[role="button"],input,select,textarea,.filter,.service,.project-card,.system,.repo,.back-top{cursor:auto}}
+
 </style>
 </head>
 <body>
