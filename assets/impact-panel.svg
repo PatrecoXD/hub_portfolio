@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 820">
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#080808"/><stop offset=".48" stop-color="#777"/><stop offset="1" stop-color="#111"/></linearGradient>
+ <radialGradient id="moon"><stop stop-color="#eee"/><stop offset=".62" stop-color="#aaa"/><stop offset="1" stop-color="#555"/></radialGradient>
+ <pattern id="dots" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#111"/></pattern>
+ <pattern id="hatch" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><path d="M0 0V12" stroke="#111" stroke-width="3"/></pattern>
+ <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 .7 0 0 0 0 .7 0 0 0 0 .7 0 0 0 .18 0"/></filter>
+</defs>
+<rect width="1600" height="820" fill="url(#sky)"/>
+<path d="M0 0H1600V300L1400 270 1270 320 1110 280 950 350 760 290 610 370 430 310 250 365 0 290Z" fill="#aaa" opacity=".34"/>
+<path d="M0 160l180-85 160 80 170-100 170 130 180-110 180 90 190-120 180 110 190-90v260H0Z" fill="#ddd" opacity=".13"/>
+<circle cx="1190" cy="280" r="205" fill="url(#moon)" opacity=".85"/>
+<circle cx="1190" cy="280" r="205" fill="url(#dots)" opacity=".58"/>
+<path d="M1030 130l60 30 25-60 48 95 58-75 35 80 80-45-30 95 70 38-86 45 30 70-88-28-40 95-42-95-78 30 26-82-80-30 80-42z" fill="#222" opacity=".72"/>
+<!-- distant skyline -->
+<g fill="#080808" stroke="#aaa" stroke-width="3" opacity=".96">
+<path d="M0 820V590l60-30 22 15 25-130 30 110 40-25 35 290z"/>
+<path d="M150 820l40-270 25 18 24-90 18 95 42-35 55 282z"/>
+<path d="M330 820l40-170 30-15 20-190 25 170 32-30 48 235z"/>
+<path d="M540 820l30-250 35-30 22-190 22 170 30-15 45 315z"/>
+<path d="M760 820l45-200 40-25 15-150 25 150 55 20 35 205z"/>
+<path d="M1030 820l45-270 35-25 20-180 25 180 40 15 55 280z"/>
+<path d="M1260 820l35-210 42-20 24-130 24 140 40 20 55 200z"/>
+<path d="M1450 820l35-300 35-35 20-145 22 160 38 25v295z"/>
+</g>
+<g fill="none" stroke="#ddd" stroke-width="3" opacity=".55">
+<path d="M28 630l90-70m-70 125 90-65M195 600l75-65m-52 120 74-68M580 610l90-65m-75 125 95-70M1080 600l90-70m-55 130 85-70"/>
+<path d="M0 740h160m210-70h160m280 80h150m260-95h170"/>
+</g>
+<!-- broken elevated structures -->
+<path d="M0 525l430 80 220-22 160 90 230-8 240 60 320-35" fill="none" stroke="#050505" stroke-width="38"/>
+<path d="M0 515l430 80 220-22 160 90 230-8 240 60 320-35" fill="none" stroke="#bbb" stroke-width="4"/>
+<!-- giant original biomechanical silhouette -->
+<g fill="#080808" stroke="#ddd" stroke-width="5" stroke-linejoin="round">
+<path d="M910 420l-55-120 22-95 72-88 110-42 120 40 70 85-18 95-72 74-45 120-110 45z"/>
+<path d="M1050 145l-100-95-25-45 92 38 85 66 55-80 22-74 25 105-30 110z"/>
+<path d="M1120 180l120-100 78-35-55 95-85 110z"/>
+<path d="M965 390l-105 90-90 135 30 18 145-95 95-95z"/>
+<path d="M1190 390l115 100 90 150-30 20-145-100-95-95z"/>
+<path d="M1000 470l-25 160 30 130 45-8 12-160 25-100z"/>
+<path d="M1135 470l48 155-5 140-48 0-28-165-20-115z"/>
+</g>
+<g fill="none" stroke="#aaa" stroke-width="4" opacity=".9">
+<path d="M1000 150l75 60 45-28 45 65M975 290l95 30 75-40M940 385l95 25 50-45M1155 400l-35 70M1010 490l45 90m85-85 40 95"/>
+<path d="M900 320l-85-90m360-110 95-100M1280 330l100 45"/>
+</g>
+<!-- foreground lone observer -->
+<g stroke="#eee" stroke-width="4">
+<circle cx="755" cy="590" r="24" fill="#050505"/>
+<path d="M730 620l-22 95 12 105h35l12-104-7-96z" fill="#111"/>
+<path d="M720 635l-38 90m80-90 38 90M728 815l-18 5m52-5 18 5" fill="none"/>
+<path d="M738 628l30 0" stroke="#777"/>
+</g>
+<path d="M0 0H1600V820H0Z" filter="url(#grain)" opacity=".42"/>
+<g fill="#eee" font-family="monospace" font-size="19" opacity=".8"><text x="44" y="58">ARCHIVE / IMPACT RECORD 00-03</text><text x="44" y="88">STATUS: HUMAN OBSERVATION</text><text x="1380" y="760" transform="rotate(-90 1380 760)">AFTER THE END // 03:17</text></g>
+</svg>
