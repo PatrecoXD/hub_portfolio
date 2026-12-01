@@ -147,6 +147,40 @@ html,body{cursor:var(--longinus-cursor) 3 3,auto}
 a,button,[role="button"],input,select,textarea,.filter,.service,.project-card,.system,.repo,.back-top{cursor:var(--longinus-cursor) 3 3,pointer}
 @media(hover:none),(pointer:coarse){html,body,a,button,[role="button"],input,select,textarea,.filter,.service,.project-card,.system,.repo,.back-top{cursor:auto}}
 
+
+/* NERV / MAGI visual accents — monochrome remains dominant */
+:root{--nerv-red:#d71924;--nerv-orange:#f07824;--nerv-red-glow:rgba(215,25,36,.22);--nerv-orange-glow:rgba(240,120,36,.16)}
+/* Orange is reserved for system metadata, active indicators and technical markers */
+.eyebrow b,.step-number,.hero-note,.meta,.status-label{color:var(--nerv-orange)}
+.navlinks a:before{color:var(--nerv-orange)}
+.online i{background:var(--nerv-red);box-shadow:0 0 10px var(--nerv-red)}
+.activity{border-left-color:var(--nerv-red)}
+.slashes{background:repeating-linear-gradient(130deg,var(--nerv-red) 0 4px,transparent 4px 7px)}
+/* MAGI scan line on cards: subtle and only visible while hovering */
+.project-card:after,.service:after,.stack-item:after,.step:after{
+ content:"";position:absolute;left:0;right:0;top:-2px;height:2px;opacity:0;
+ background:linear-gradient(90deg,transparent,var(--nerv-orange),var(--nerv-red),transparent);
+ pointer-events:none;z-index:2
+}
+@keyframes nerv-scan{0%{transform:translateY(0);opacity:0}12%{opacity:.9}88%{opacity:.75}100%{transform:translateY(220px);opacity:0}}
+@media(hover:hover) and (pointer:fine){
+ .project-card:hover:after,.service:hover:after,.stack-item:hover:after,.step:hover:after{animation:nerv-scan .75s ease-out 1}
+ /* Target lock: corner brackets emerge without recoloring the whole card */
+ .project-card:hover,.service:hover,.stack-item:hover,.step:hover{outline:1px solid rgba(215,25,36,.45);outline-offset:-5px}
+ .project-card:hover .project-info h3,.service:hover .symbol{color:#f0f0f0;text-shadow:0 0 10px rgba(255,255,255,.18)}
+ .btn.red,.filter.active{border-color:var(--nerv-red)}
+ .btn:not(.red):hover{box-shadow:0 0 0 1px rgba(240,120,36,.45),0 0 15px var(--nerv-orange-glow)}
+ .repo:hover span:last-child{color:var(--nerv-orange)}
+ .contact-links a:hover{border-bottom-color:var(--nerv-orange)}
+}
+/* Small orange status details; avoid turning panels into colored blocks */
+.status-pill{border-color:#6d4a32;background:#17100b;color:#e9a16d}
+.event:before{background:var(--nerv-red);box-shadow:0 0 0 3px #351014}
+::selection{background:var(--nerv-red);color:#fff}
+@media(prefers-reduced-motion:reduce){
+ .project-card:after,.service:after,.stack-item:after,.step:after{animation:none!important}
+}
+
 </style>
 </head>
 <body>
