@@ -168,12 +168,16 @@ a,button,[role="button"],input,select,textarea,.filter,.service,.project-card,.s
  border-bottom:1px solid rgba(240,120,36,.7);
  box-shadow:0 3px 10px rgba(215,25,36,.18)
 }
-@keyframes nerv-button-scan{0%{transform:translateY(0);opacity:0}8%{opacity:.9}92%{opacity:.9}100%{transform:translateY(430%);opacity:0}}
+@keyframes nerv-button-scan{0%{transform:translateY(0);opacity:0}10%{opacity:1}90%{opacity:1}100%{transform:translateY(430%);opacity:0}}
 @media(hover:hover) and (pointer:fine){
- .btn:hover:after,.filter:hover:after,.menu-toggle:hover:after{animation:nerv-button-scan 1.65s ease-in-out infinite alternate}
-}
-@media(prefers-reduced-motion:reduce){
- .btn:hover:after,.filter:hover:after,.menu-toggle:hover:after{animation:none!important;opacity:0!important}
+ .btn:hover:after,.filter:hover:after,.menu-toggle:hover:after{
+  animation-name:nerv-button-scan!important;
+  animation-duration:1.35s!important;
+  animation-timing-function:linear!important;
+  animation-iteration-count:infinite!important;
+  animation-direction:alternate!important;
+  animation-fill-mode:both!important
+ }
 }
 /* MAGI scan line on cards: subtle and only visible while hovering */
 .project-card:after,.service:after,.stack-item:after,.step:after{
