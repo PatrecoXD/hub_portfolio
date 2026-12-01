@@ -216,6 +216,29 @@ a,button,[role="button"],input,select,textarea,.filter,.service,.project-card,.s
 .contrib-note{font:9px/1.55 var(--mono)!important;color:#858585!important;margin:10px 0 5px!important}.contrib-status{font:8px var(--mono);color:#777;letter-spacing:.06em}
 .contrib-loading{grid-column:1/-1;font:8px var(--mono);color:#999;padding:12px 0}
 @media(max-width:650px){.contrib-stats strong{font-size:22px}.contrib-head{font-size:8px}.contrib-months,.contrib-grid{grid-template-columns:repeat(53,8px)}}
+
+/* FIX DEFINITIVO: scanner em loop contínuo, independente de reduced-motion */
+.btn,.filter,.menu-toggle{position:relative;overflow:hidden;isolation:isolate}
+.btn:after,.filter:after,.menu-toggle:after{
+ content:"";position:absolute;left:0;right:0;top:0;height:3px;
+ opacity:0;pointer-events:none;z-index:5;will-change:top;
+ background:linear-gradient(90deg,transparent 0%,#f07824 20%,#d71924 50%,#f07824 80%,transparent 100%);
+ box-shadow:0 0 6px rgba(215,25,36,.95),0 0 14px rgba(240,120,36,.7);
+}
+@keyframes nerv-button-scan-loop{
+ from{top:0;opacity:1}
+ to{top:calc(100% - 3px);opacity:1}
+}
+.btn:hover:after,.filter:hover:after,.menu-toggle:hover:after{
+ animation-name:nerv-button-scan-loop!important;
+ animation-duration:1.1s!important;
+ animation-timing-function:linear!important;
+ animation-iteration-count:infinite!important;
+ animation-direction:alternate!important;
+ animation-play-state:running!important;
+ opacity:1!important;
+}
+
 </style>
 </head>
 <body>
