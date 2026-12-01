@@ -16,7 +16,7 @@ a{color:inherit;text-decoration:none}button,input,textarea,select{font:inherit}b
 .wrap{width:min(1380px,calc(100% - 38px));margin-inline:auto}.mono,.nav,.eyebrow,.panel-title,.tag,.meta,.footer,.status-label{font-family:var(--mono)}
 .top{position:sticky;top:0;z-index:15;background:#050505ed;border-bottom:1px solid #777;backdrop-filter:blur(12px)}
 .nav{height:54px;display:flex;align-items:center;gap:24px;font-size:10px;letter-spacing:.04em;text-transform:uppercase}
-.brand{display:flex;align-items:center;gap:11px;font-size:16px;margin-right:auto;white-space:nowrap}.mark{width:29px;height:29px;border:1px solid #eee;background:repeating-linear-gradient(135deg,#eee 0 4px,#111 4px 8px);display:grid;place-items:center}.mark:after{content:"P";background:#eee;color:#111;padding:0 4px;font-weight:700}
+.brand{display:flex;align-items:center;gap:11px;font-size:16px;margin-right:auto;white-space:nowrap}.mark{width:32px;height:32px;flex:none;border:1px solid #d71924;background:#080808;display:grid;place-items:center;overflow:hidden;box-shadow:0 0 9px rgba(215,25,36,.22)}.mark img{display:block;width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.12)}
 .navlinks{display:flex;gap:clamp(13px,2.6vw,36px)}.navlinks a{color:#ddd;transition:.2s}.navlinks a:before{content:"/ ";color:var(--red)}.navlinks a:hover{color:#fff}.online{display:flex;gap:9px;align-items:center;white-space:nowrap}.online i{width:9px;height:9px;border-radius:50%;background:var(--red);box-shadow:0 0 12px var(--red)}
 .menu-toggle{display:none;background:transparent;border:1px solid #777;color:white;padding:7px 9px;font:10px var(--mono)}
 main{padding-bottom:0}
@@ -188,7 +188,7 @@ a,button,[role="button"],input,select,textarea,.filter,.service,.project-card,.s
 </head>
 <body>
 <header class="top"><nav class="nav wrap">
-<a class="brand" href="#inicio"><span class="mark"></span>Patrecokkj</a>
+<a class="brand" href="#inicio"><span class="mark"><img src="/assets/shinji-mark.svg" alt="Shinji Ikari"></span>Patrecokkj</a>
 <div class="navlinks" id="navlinks"><a href="#inicio">Início</a><a href="#projetos">Projetos</a><a href="#servicos">Serviços</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a></div>
 <span class="online">ONLINE <i></i></span><button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">MENU ☰</button>
 </nav></header>
