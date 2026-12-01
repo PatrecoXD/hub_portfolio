@@ -159,24 +159,19 @@ a,button,[role="button"],input,select,textarea,.filter,.service,.project-card,.s
 .online i{background:var(--nerv-red);box-shadow:0 0 10px var(--nerv-red)}
 .activity{border-left-color:var(--nerv-red)}
 .slashes{background:repeating-linear-gradient(130deg,var(--nerv-red) 0 4px,transparent 4px 7px)}
-/* Continuous vertical scanner on buttons while hovered */
+/* Continuous vertical scanner — loops between both edges while hovered */
 .btn,.filter,.menu-toggle{position:relative;overflow:hidden;isolation:isolate}
 .btn:after,.filter:after,.menu-toggle:after{
- content:"";position:absolute;left:0;right:0;top:-45%;height:34%;
- opacity:0;pointer-events:none;z-index:0;
- background:linear-gradient(180deg,transparent,rgba(240,120,36,.08) 30%,rgba(215,25,36,.5) 50%,rgba(240,120,36,.12) 72%,transparent);
- border-bottom:1px solid rgba(240,120,36,.7);
- box-shadow:0 3px 10px rgba(215,25,36,.18)
+ content:"";position:absolute;left:0;right:0;top:0;height:3px;
+ opacity:0;pointer-events:none;z-index:2;
+ background:linear-gradient(90deg,transparent,rgba(240,120,36,.95) 18%,rgba(215,25,36,1) 50%,rgba(240,120,36,.95) 82%,transparent);
+ box-shadow:0 0 5px rgba(215,25,36,.9),0 0 12px rgba(240,120,36,.55)
 }
-@keyframes nerv-button-scan{0%{transform:translateY(0);opacity:0}10%{opacity:1}90%{opacity:1}100%{transform:translateY(430%);opacity:0}}
+@keyframes nerv-button-scan{0%{top:0;opacity:1}100%{top:calc(100% - 3px);opacity:1}}
 @media(hover:hover) and (pointer:fine){
  .btn:hover:after,.filter:hover:after,.menu-toggle:hover:after{
-  animation-name:nerv-button-scan!important;
-  animation-duration:1.35s!important;
-  animation-timing-function:linear!important;
-  animation-iteration-count:infinite!important;
-  animation-direction:alternate!important;
-  animation-fill-mode:both!important
+  animation:nerv-button-scan .85s ease-in-out infinite alternate!important;
+  opacity:1!important
  }
 }
 /* MAGI scan line on cards: subtle and only visible while hovering */
