@@ -77,6 +77,69 @@ h1{font:400 clamp(54px,7vw,92px)/.96 var(--mono);letter-spacing:-.085em;margin:1
 .systems{grid-template-columns:1fr 1fr;gap:4px}.system{padding:5px 3px}.section-grid{grid-template-columns:1fr}.about{min-height:260px;background-size:auto 100%}.about-content{max-width:72%}.service-grid{grid-template-columns:repeat(2,1fr)}
 .project-grid{grid-template-columns:1fr}.project-card.featured{grid-column:auto;grid-template-columns:.72fr 1fr;min-height:210px}.project-card.featured .project-image{min-height:100%}.lower{grid-template-columns:1fr}.stack-grid{grid-template-columns:repeat(2,1fr)}.workflow{grid-template-columns:1fr}.contact{grid-template-columns:1fr;background-position:65% center}.contact-form{grid-template-columns:1fr}.field.full{grid-column:auto}.footer{font-size:8px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+
+/* NERV interaction layer — restrained red warning-system motion */
+:root{--motion-fast:180ms;--motion-mid:260ms;--nerv-glow:rgba(215,25,36,.24)}
+a,button,.service,.project-card,.system,.stack-item,.step,.repo,.filter{transition:color var(--motion-fast) ease,background-color var(--motion-fast) ease,border-color var(--motion-fast) ease,box-shadow var(--motion-mid) ease,transform var(--motion-mid) cubic-bezier(.2,.75,.25,1),filter var(--motion-mid) ease}
+a:focus-visible,button:focus-visible,.service:focus-visible,.project-card:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+@media(hover:hover) and (pointer:fine){
+ .navlinks a:hover{color:#fff;text-shadow:0 0 10px rgba(255,255,255,.5)}
+ .btn:hover{transform:translateY(-2px);box-shadow:0 0 0 1px var(--red),0 0 18px var(--nerv-glow)}
+ .system:hover{transform:translateY(-2px);border-color:var(--red);box-shadow:inset 3px 0 0 var(--red),0 0 14px var(--nerv-glow)}
+ .service:hover{transform:translateY(-4px);box-shadow:inset 0 0 0 1px var(--red),0 0 18px var(--nerv-glow)}
+ .project-card:hover{transform:translateY(-4px);box-shadow:0 7px 24px rgba(0,0,0,.55),0 0 0 1px var(--red),0 0 18px var(--nerv-glow)}
+ .project-card:hover .project-image{filter:grayscale(1) contrast(1.18) brightness(1.12)}
+ .project-link:hover,.contact-links a:hover{color:#ff7379;text-shadow:0 0 9px var(--nerv-glow)}
+ .filter:hover{transform:translateY(-2px);box-shadow:0 0 12px var(--nerv-glow)}
+ .stack-item:hover,.step:hover{transform:translateY(-3px);border-color:var(--red);background:linear-gradient(135deg,#16090a,#080808 70%);box-shadow:0 0 16px var(--nerv-glow)}
+ .repo:hover{transform:translateX(4px);border-color:var(--red);color:#fff}
+ .back-top:hover{transform:translateY(-3px);box-shadow:0 0 15px var(--nerv-glow)}
+}
+.btn.red:hover,.filter.active{background:linear-gradient(110deg,#30090d,#100708);color:#ff777d}
+.project-card,.service,.stack-item,.step{position:relative}
+.project-card:focus-within,.service:focus-visible{border-color:var(--red)}
+/* Larger, more comfortable reading scale */
+body{font-size:16px}
+.nav{font-size:11px}
+.brand{font-size:17px}
+.navlinks a{font-size:11px}
+.eyebrow{font-size:11px}
+.role{font-size:clamp(17px,1.8vw,23px)}
+.intro{font-size:15px;line-height:1.75}
+.panel-title{font-size:14px}
+.system-name{font-size:12px}
+.system small{font-size:11px}
+.activity strong{font-size:12px}
+.activity p,.meta{font-size:11px}
+.about p{font-size:14px;line-height:1.8}
+.motto{font-size:12px!important}
+.service{font-size:12px}
+.project-info h3{font-size:17px}
+.project-info p{font-size:13px;line-height:1.65}
+.tag{font-size:9px}
+.project-link{font-size:10px}
+.event time{font-size:11px}
+.event p{font-size:11px;line-height:1.6}
+.github p,.stack-item span,.step p,.contact p{font-size:13px;line-height:1.7}
+.stack-item strong,.step h3{font-size:12px}
+.step-number{font-size:11px}
+.contact-links a{font-size:11px}
+.field label{font-size:10px}
+.field input,.field select,.field textarea{font-size:13px}
+.btn,.filter{font-size:11px}
+.footer{font-size:10px}
+@media(max-width:650px){
+ .navlinks a{font-size:12px}
+ .intro{font-size:14px}
+ .panel-title{font-size:13px}
+ .about p,.project-info p,.github p,.stack-item span,.step p,.contact p{font-size:12px}
+ .service{font-size:11px}
+ .footer{font-size:9px}
+}
+@media(prefers-reduced-motion:reduce){
+ a,button,.service,.project-card,.system,.stack-item,.step,.repo,.filter{transition:none!important}
+}
+
 </style>
 </head>
 <body>
