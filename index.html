@@ -1,164 +1,201 @@
 <!doctype html>
-<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#090909"><meta name="description" content="Patrecokkj — desenvolvimento, automação e projetos digitais."><title>Patrecokkj // Personal Archive</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#050505">
+<meta name="description" content="Patrecokkj — portfólio de desenvolvimento, automação, dashboards e soluções digitais.">
+<title>Patrecokkj // NERV Personal Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#090909;--panel:#111;--line:#666;--muted:#aaa;--white:#eee;--red:#d9232e;--green:#8aab8a;--mono:"IBM Plex Mono",monospace;--sans:"Space Grotesk",sans-serif}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:75px}body{margin:0;background:var(--bg);color:var(--white);font-family:var(--sans);overflow-x:hidden}body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:10;opacity:.1;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.4'/%3E%3C/svg%3E")}a{color:inherit;text-decoration:none}::selection{background:var(--red);color:#fff}.mono,.nav,.eyebrow,.panel-title,.tag,.meta,.footer{font-family:var(--mono)}.wrap{width:min(1200px,calc(100% - 36px));margin:auto}.top{position:sticky;top:0;z-index:8;background:#090909ed;border-bottom:1px solid #666;backdrop-filter:blur(12px)}.nav{height:60px;display:flex;align-items:center;gap:25px;font-size:10px;letter-spacing:.07em;text-transform:uppercase}.brand{font-size:17px;font-weight:600;margin-right:auto;display:flex;gap:10px;align-items:center}.mark{width:25px;height:25px;border:1px solid #eee;background:repeating-linear-gradient(135deg,#eee 0 4px,#111 4px 8px);display:grid;place-items:center}.mark:after{content:"P";background:#eee;color:#111;padding:0 3px}.navlinks{display:flex;gap:clamp(12px,3vw,34px)}.navlinks a{color:#ccc}.navlinks a:before{content:"/ ";color:var(--red)}.navlinks a:hover{color:#fff}.online{display:flex;gap:8px;align-items:center}.online i,.dot{width:8px;height:8px;border-radius:50%;background:var(--red);display:inline-block;box-shadow:0 0 10px var(--red)}
-.hero{min-height:480px;border:1px solid #777;border-top:0;display:grid;grid-template-columns:1.05fr .95fr;overflow:hidden;background:linear-gradient(90deg,#080808 0 45%,#151515)}.hero-copy{padding:70px 5%;position:relative;z-index:1}.eyebrow{font-size:10px;letter-spacing:.13em;color:#e88b91;text-transform:uppercase}.eyebrow b{color:var(--red)}h1{font-size:clamp(56px,8vw,100px);line-height:.9;letter-spacing:-.075em;font-weight:500;margin:20px 0 12px}h1 span{color:#aaa}.role{font-size:clamp(15px,2vw,20px);margin:0 0 24px}.intro{font-size:14px;line-height:1.7;color:#bbb;max-width:450px}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:30px}.btn{font:11px var(--mono);padding:12px 16px;border:1px solid #777;text-transform:uppercase}.btn.red{background:#b91924;border-color:var(--red)}.btn:hover{background:#eee;color:#111;border-color:#eee}.art{position:relative;min-height:360px;overflow:hidden;background:radial-gradient(ellipse at 55% 40%,#777,#292929 35%,#080808 74%)}.art:before{content:"";position:absolute;inset:0;background:repeating-radial-gradient(ellipse at 55% 45%,transparent 0 7px,#eee 8px 9px);opacity:.12}.sun{position:absolute;width:min(30vw,290px);aspect-ratio:1;right:15%;top:10%;border-radius:50%;background:radial-gradient(circle at 40% 35%,#ddd,#666 55%,#222);opacity:.7}.sun:after{content:"";position:absolute;inset:-4%;border-radius:50%;background:repeating-linear-gradient(115deg,transparent 0 5px,#111 6px 7px);opacity:.6}.ruin{position:absolute;bottom:-5%;background:linear-gradient(110deg,#050505,#555,#080808);clip-path:polygon(20% 0,80% 10%,100% 100%,0 100%)}.ruin.a{left:3%;width:35%;height:65%;transform:rotate(8deg)}.ruin.b{right:2%;width:27%;height:85%;transform:rotate(-9deg)}.person{position:absolute;bottom:0;left:50%;width:70px;height:180px;transform:translateX(-50%)}.person:before{content:"";position:absolute;top:0;left:24px;width:24px;height:30px;border-radius:50%;background:#080808;border:1px solid #aaa}.person:after{content:"";position:absolute;top:29px;left:5px;width:60px;height:110px;background:linear-gradient(90deg,#111 0 20%,#aaa 22% 24%,#222 25% 75%,#aaa 77% 79%,#111 80%);clip-path:polygon(25% 0,75% 0,100% 100%,0 100%)}.person i{position:absolute;bottom:0;left:17px;width:13px;height:52px;background:#080808;box-shadow:22px 0 #080808;z-index:2}.artnote{position:absolute;top:18px;left:18px;font:9px/1.8 var(--mono)}.vertical{position:absolute;right:15px;bottom:18px;writing-mode:vertical-rl;font:10px var(--mono);letter-spacing:.12em}
-.status-band{display:grid;grid-template-columns:1fr 270px;gap:10px;padding:12px 0;border-bottom:1px solid #666}.panel{background:var(--panel);border:1px solid #666;padding:17px;position:relative;overflow:hidden}.panel-title{font-size:12px;text-transform:uppercase;display:flex;gap:9px;align-items:center;margin-bottom:15px}.slashes{width:24px;height:10px;background:repeating-linear-gradient(130deg,var(--red) 0 4px,transparent 4px 7px)}.systems{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.system{display:flex;gap:9px;align-items:center;font-size:11px;color:#ccc}.system small{display:block;font:9px var(--mono);color:#91aa91;margin-top:3px}.system .dot{background:var(--green);box-shadow:0 0 8px var(--green)}.activity{border-left:3px solid var(--red)}.activity strong{font:10px var(--mono)}.activity p{font-size:11px;color:#aaa;line-height:1.5;margin:8px 0 0}
-.grid{display:grid;grid-template-columns:1.1fr .9fr;gap:10px;margin-top:10px}.about{min-height:260px}.about p{font-size:12px;line-height:1.8;color:#bbb;max-width:430px}.motto{color:#e15c63!important;font:10px var(--mono)!important}.face{position:absolute;right:-10px;bottom:-30px;width:45%;height:110%;opacity:.22;background:repeating-linear-gradient(120deg,transparent 0 6px,#ddd 7px 8px);clip-path:polygon(35% 0,72% 8%,100% 48%,82% 100%,18% 93%,0 30%);mask-image:radial-gradient(ellipse,#000 20%,transparent 75%)}.about-content{position:relative;z-index:1}.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.service{border:1px solid #555;min-height:88px;display:flex;align-items:center;justify-content:center;flex-direction:column;text-align:center;font-size:10px;line-height:1.5;transition:.2s}.service:hover,.project-row:hover{border-color:var(--red);background:#1a1011}.symbol{font:22px var(--mono);margin-bottom:7px}
-.projects{margin-top:10px}.section-head{display:flex;justify-content:space-between;align-items:center;gap:12px}.meta{font-size:9px;color:#888}.project-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:9px}.feature{border:1px solid #555;display:grid;grid-template-columns:.7fr 1fr;min-height:190px}.project-image{background:radial-gradient(circle at 50% 35%,#999,#333 45%,#080808 80%);position:relative;overflow:hidden}.project-image:after{content:"";position:absolute;left:18%;bottom:-25%;width:65%;height:100%;background:linear-gradient(110deg,#080808,#777,#080808);clip-path:polygon(35% 0,80% 8%,100% 100%,0 100%)}.project-info{padding:16px;display:flex;flex-direction:column}.project-info h3{font-size:19px;margin:0 0 8px}.project-info p{font-size:11px;line-height:1.6;color:#aaa;margin:0 0 12px}.tags{display:flex;gap:5px;flex-wrap:wrap;margin-top:auto}.tag{font-size:8px;border:1px solid #555;padding:5px 6px;color:#bbb}.link{font:10px var(--mono);color:#e35a61;margin-top:13px}.project-list{display:flex;flex-direction:column;gap:6px}.project-row{border:1px solid #555;padding:12px;display:flex;align-items:center;justify-content:space-between;font-size:11px;transition:.2s}.project-row small{display:block;font:8px var(--mono);color:#888;margin-top:5px}.project-row b{font:18px var(--mono)}
-.lower{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}.timeline{border-left:1px solid #666;margin:10px 0 0 8px;padding-left:20px}.event{position:relative;padding-bottom:17px}.event:before{content:"";position:absolute;left:-24px;top:3px;width:7px;height:7px;border-radius:50%;background:var(--red);box-shadow:0 0 0 3px #361014}.event time{font:9px var(--mono)}.event p{font-size:10px;color:#999;margin:5px 0}.github{background:linear-gradient(140deg,#151515,#080808);display:flex;flex-direction:column;justify-content:space-between}.count{font-size:36px;margin:5px 0}.github p{font-size:11px;line-height:1.6;color:#aaa}.stats{display:flex;gap:20px;font:9px var(--mono);color:#aaa}.stats strong{display:block;font:18px var(--sans);color:#fff}.repos{display:grid;gap:7px;margin:12px 0}.repo{display:flex;justify-content:space-between;border-top:1px solid #333;padding-top:7px;font:9px var(--mono);color:#ccc}.repo span:last-child{color:#888}
-.contact{margin-top:10px;border:1px solid #666;padding:22px;display:grid;grid-template-columns:1fr 1fr;gap:15px}.contact h2{font-size:clamp(26px,4vw,42px);line-height:1;margin:12px 0}.contact p{font-size:11px;line-height:1.7;color:#aaa;max-width:400px}.contact-links{display:flex;flex-direction:column;justify-content:center}.contact-links a{padding:14px 4px;border-bottom:1px solid #444;font:11px var(--mono);display:flex;justify-content:space-between}.contact-links a:hover{color:#f16a70}.footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:1px solid #777;margin-top:12px;padding:17px 0 25px;font-size:8px;color:#888;text-transform:uppercase}.footer em{color:var(--red);font-style:normal}.reveal{opacity:0;transform:translateY(12px);transition:.6s}.reveal.visible{opacity:1;transform:none}
-@media(max-width:780px){.nav{gap:12px}.navlinks{gap:11px}.navlinks a{font-size:8px}.online{display:none}.hero{grid-template-columns:1fr}.hero-copy{padding:55px 7% 25px}.art{min-height:290px}.status-band{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.lower{grid-template-columns:1fr 1fr}}
-@media(max-width:540px){.wrap{width:calc(100% - 20px)}.nav{height:54px}.brand{font-size:14px}.navlinks{gap:8px}.navlinks a{font-size:7px}.navlinks a:nth-child(3){display:none}.hero-copy{padding:44px 20px 24px}h1{font-size:58px}.art{min-height:260px}.systems{grid-template-columns:1fr 1fr;row-gap:15px}.service-grid{grid-template-columns:repeat(2,1fr)}.project-grid{grid-template-columns:1fr}.feature{grid-template-columns:.6fr 1fr;min-height:180px}.lower{grid-template-columns:1fr}.contact{grid-template-columns:1fr;padding:17px}.footer{font-size:7px}}
+:root{--bg:#050505;--panel:#090909;--line:#747474;--muted:#a5a5a5;--white:#f1f1f1;--red:#d71924;--green:#85b486;--mono:"IBM Plex Mono",monospace;--sans:"Space Grotesk",sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:72px}body{margin:0;background:var(--bg);color:var(--white);font-family:var(--sans);overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;z-index:20;pointer-events:none;opacity:.075;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.5'/%3E%3C/svg%3E")}
+a{color:inherit;text-decoration:none}button,input,textarea,select{font:inherit}button{cursor:pointer}::selection{background:var(--red);color:#fff}
+.wrap{width:min(1380px,calc(100% - 38px));margin-inline:auto}.mono,.nav,.eyebrow,.panel-title,.tag,.meta,.footer,.status-label{font-family:var(--mono)}
+.top{position:sticky;top:0;z-index:15;background:#050505ed;border-bottom:1px solid #777;backdrop-filter:blur(12px)}
+.nav{height:54px;display:flex;align-items:center;gap:24px;font-size:10px;letter-spacing:.04em;text-transform:uppercase}
+.brand{display:flex;align-items:center;gap:11px;font-size:16px;margin-right:auto;white-space:nowrap}.mark{width:29px;height:29px;border:1px solid #eee;background:repeating-linear-gradient(135deg,#eee 0 4px,#111 4px 8px);display:grid;place-items:center}.mark:after{content:"P";background:#eee;color:#111;padding:0 4px;font-weight:700}
+.navlinks{display:flex;gap:clamp(13px,2.6vw,36px)}.navlinks a{color:#ddd;transition:.2s}.navlinks a:before{content:"/ ";color:var(--red)}.navlinks a:hover{color:#fff}.online{display:flex;gap:9px;align-items:center;white-space:nowrap}.online i{width:9px;height:9px;border-radius:50%;background:var(--red);box-shadow:0 0 12px var(--red)}
+.menu-toggle{display:none;background:transparent;border:1px solid #777;color:white;padding:7px 9px;font:10px var(--mono)}
+main{padding-bottom:0}
+.hero{position:relative;min-height:410px;height:clamp(370px,34vw,470px);overflow:hidden;border:1px solid #888;border-top:0;background:#090909 url('assets/reference-hero.svg') right center/auto 100% no-repeat;isolation:isolate}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#050505 0%,rgba(5,5,5,.98) 23%,rgba(5,5,5,.78) 45%,rgba(5,5,5,.06) 78%),linear-gradient(0deg,rgba(0,0,0,.35),transparent 48%);z-index:-1}
+.hero-copy{width:min(700px,58%);min-height:100%;padding:55px 4.2%;display:flex;flex-direction:column;justify-content:center}
+.eyebrow{font-size:10px;letter-spacing:.1em;color:#f0a1a5;text-transform:uppercase}.eyebrow b{color:var(--red)}
+h1{font:400 clamp(54px,7vw,92px)/.96 var(--mono);letter-spacing:-.085em;margin:16px 0 8px;text-shadow:0 2px 16px #000}
+.role{font-size:clamp(15px,1.7vw,21px);margin:0 0 17px}.intro{font-size:13px;line-height:1.7;color:#d0d0d0;max-width:450px}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}.btn{display:inline-flex;align-items:center;gap:8px;font:10px var(--mono);padding:11px 14px;border:1px solid #888;text-transform:uppercase;transition:.2s;background:#080808b8}.btn.red{color:var(--red);border-color:var(--red)}.btn:hover{background:#eee;color:#090909;border-color:#eee}
+.hero-note{position:absolute;right:18px;top:35px;writing-mode:vertical-rl;font:10px var(--mono);letter-spacing:.12em;color:#ddd}
+.panel{position:relative;overflow:hidden;background:rgba(7,7,7,.94);border:1px solid #777;padding:17px;outline:1px solid #242424;outline-offset:-5px}
+.panel:after{content:"";position:absolute;right:0;top:0;width:28px;height:17px;background:repeating-linear-gradient(135deg,#ddd 0 3px,transparent 3px 6px);opacity:.7;pointer-events:none}
+.panel-title{display:flex;align-items:center;gap:9px;font-size:12px;letter-spacing:.025em;text-transform:uppercase;margin-bottom:14px}
+.slashes{width:26px;height:11px;flex:none;background:repeating-linear-gradient(130deg,var(--red) 0 4px,transparent 4px 7px);transform:skew(-17deg)}
+.status-band{display:grid;grid-template-columns:1fr 260px;gap:10px;padding:10px 0 12px;border-bottom:1px solid #777}
+.systems{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.system{display:flex;align-items:center;gap:10px;padding:6px 8px;min-width:0;border:1px solid transparent;transition:.2s}.system:hover{border-color:#555;background:#111}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--green);box-shadow:0 0 8px #4c8d4c;flex:none}
+.system-name{font:11px var(--mono);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.system small{display:block;color:var(--green);font:10px var(--mono);margin-top:3px}
+.activity{border-left:3px solid var(--red);padding-left:14px}.activity strong{font:11px var(--mono)}.activity p{font:10px/1.5 var(--mono);color:#aaa;margin:7px 0 0}
+.section-grid{display:grid;grid-template-columns:1.18fr .82fr;gap:10px;margin-top:10px}
+.about{min-height:265px;background:#080808 url('assets/reference-portrait.svg') right center/auto 100% no-repeat}
+.about:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#080808 0%,#080808 43%,rgba(8,8,8,.25) 100%);pointer-events:none}
+.about-content{position:relative;z-index:1;max-width:58%}.about p{font-size:12px;line-height:1.75;color:#ccc;margin:9px 0}.motto{color:#e45b62!important;font:11px var(--mono)!important;letter-spacing:.025em}
+.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.service{min-height:96px;border:1px solid #555;background:#070707;display:flex;align-items:center;justify-content:center;flex-direction:column;text-align:center;font:10px/1.45 var(--sans);transition:.2s;clip-path:polygon(0 0,calc(100% - 12px) 0,100% 12px,100% 100%,0 100%)}
+.service:hover{border-color:var(--red);background:#180d0e;transform:translateY(-2px)}
+.symbol{font:24px var(--mono);margin-bottom:7px;color:#eee}
+.section{margin-top:10px}
+.section-head{display:flex;justify-content:space-between;align-items:center;gap:10px}.meta{font-size:9px;color:#999}
+.filters{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 12px}.filter{font:9px var(--mono);padding:6px 9px;border:1px solid #555;background:#080808;color:#bbb}.filter.active,.filter:hover{border-color:var(--red);color:#fff;background:#260d10}
+.project-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.project-card{display:flex;flex-direction:column;min-height:220px;border:1px solid #666;background:#080808;transition:.2s;overflow:hidden}.project-card:hover{border-color:var(--red);transform:translateY(-2px)}
+.project-card.featured{grid-column:span 2;display:grid;grid-template-columns:.8fr 1.2fr;min-height:250px}
+.project-image{min-height:115px;background:#090909 url('assets/reference-project.svg') center/cover no-repeat;filter:grayscale(1) contrast(1.1);border-bottom:1px solid #555}
+.project-card.featured .project-image{height:100%;border-bottom:0;border-right:1px solid #555}
+.project-info{padding:14px;display:flex;flex-direction:column;flex:1}.project-top{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.project-info h3{font:500 16px var(--mono);margin:0}.project-info p{font-size:11px;line-height:1.55;color:#aaa;margin:9px 0 12px}
+.status-pill{font:8px var(--mono);padding:4px 6px;border:1px solid #427d45;background:#142016;color:#9ac99b;white-space:nowrap}
+.tags{display:flex;gap:5px;flex-wrap:wrap;margin-top:auto}.tag{font-size:8px;border:1px solid #555;padding:4px 6px;color:#bbb}
+.project-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}.project-link{font:9px var(--mono);color:#e45b62}.project-link:hover{text-decoration:underline}
+.lower{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+.timeline{border-left:1px solid #666;margin:10px 0 0 8px;padding-left:20px}.event{position:relative;padding:0 0 16px}.event:before{content:"";position:absolute;left:-24px;top:3px;width:8px;height:8px;border-radius:50%;background:var(--red);box-shadow:0 0 0 3px #351014}.event time{font:10px var(--mono)}.event p{font:10px/1.5 var(--mono);color:#aaa;margin:5px 0}
+.github{background:linear-gradient(140deg,#151515,#080808);display:flex;flex-direction:column;justify-content:space-between}.count{font:500 40px var(--sans);margin:5px 0}.github p{font-size:11px;line-height:1.6;color:#aaa}.stats{display:flex;gap:22px;font:9px var(--mono);color:#aaa;margin-top:12px}.stats strong{display:block;font:20px var(--sans);color:#fff}.repos{display:grid;gap:7px;margin:14px 0}.repo{display:flex;justify-content:space-between;gap:12px;border-top:1px solid #333;padding-top:8px;font:9px var(--mono);color:#ccc}.repo span:last-child{color:#888}
+.stack-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:7px}.stack-item{border:1px solid #555;padding:12px;background:#080808}.stack-item strong{display:block;font:11px var(--mono);margin-bottom:6px}.stack-item span{font-size:10px;color:#999;line-height:1.45}
+.workflow{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.step{border:1px solid #555;background:#080808;padding:16px;min-height:130px}.step-number{font:10px var(--mono);color:var(--red)}.step h3{font:13px var(--mono);margin:9px 0}.step p{font-size:11px;line-height:1.55;color:#aaa;margin:0}
+.contact{margin-top:10px;border:1px solid #777;outline:1px solid #292929;outline-offset:-5px;padding:22px;display:grid;grid-template-columns:.9fr 1.1fr;gap:18px;background:#080808 url('assets/reference-contact.svg') right center/auto 100% no-repeat;position:relative}
+.contact:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#080808 0%,#080808 42%,rgba(8,8,8,.85) 68%,rgba(8,8,8,.25));pointer-events:none}
+.contact>div{position:relative;z-index:1}.contact h2{font:400 clamp(25px,3vw,38px)/1.1 var(--mono);margin:12px 0}.contact p{font-size:11px;line-height:1.65;color:#aaa;max-width:390px}
+.contact-links{display:flex;flex-direction:column;justify-content:center}.contact-links a{padding:12px 4px;border-bottom:1px solid #444;font:10px var(--mono);display:flex;justify-content:space-between;gap:10px}.contact-links a:hover{color:#f16a70}
+.form-panel{display:none;margin-top:10px}.form-panel.open{display:block}.contact-form{display:grid;grid-template-columns:1fr 1fr;gap:10px}.field{display:flex;flex-direction:column;gap:6px}.field.full{grid-column:1/-1}.field label{font:9px var(--mono);color:#bbb;text-transform:uppercase}.field input,.field select,.field textarea{background:#050505;border:1px solid #555;color:#eee;padding:10px;font:11px var(--mono);width:100%;outline:none}.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--red)}.field textarea{min-height:95px;resize:vertical}
+.footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:1px solid #777;margin-top:12px;padding:15px 0 24px;font-size:9px;color:#aaa}.footer em{color:var(--red);font-style:normal}
+.back-top{position:fixed;right:18px;bottom:18px;z-index:14;width:38px;height:38px;border:1px solid #777;background:#080808;color:#fff;display:none;font:16px var(--mono)}.back-top.show{display:block}.back-top:hover{border-color:var(--red);color:var(--red)}
+.reveal{opacity:0;transform:translateY(12px);transition:.55s}.reveal.visible{opacity:1;transform:none}
+@media(max-width:900px){.wrap{width:min(100% - 24px,1380px)}.nav{gap:12px}.navlinks{gap:12px}.navlinks a{font-size:9px}.hero-copy{width:68%}.status-band{grid-template-columns:1fr}.section-grid{grid-template-columns:1fr 1fr}.project-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.stack-grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:650px){html{scroll-padding-top:60px}.wrap{width:calc(100% - 14px)}.nav{height:50px}.brand{font-size:13px}.menu-toggle{display:block}.navlinks{display:none;position:absolute;top:50px;left:0;right:0;background:#080808;border-bottom:1px solid #777;padding:14px;flex-direction:column;gap:16px}.navlinks.open{display:flex}.navlinks a{font-size:10px}.online{display:none}
+.hero{height:390px;min-height:390px;background-position:62% center}.hero-copy{width:100%;padding:35px 18px;background:linear-gradient(90deg,rgba(0,0,0,.88),rgba(0,0,0,.35))}.hero-note{right:9px;top:18px}
+.systems{grid-template-columns:1fr 1fr;gap:4px}.system{padding:5px 3px}.section-grid{grid-template-columns:1fr}.about{min-height:260px;background-size:auto 100%}.about-content{max-width:72%}.service-grid{grid-template-columns:repeat(2,1fr)}
+.project-grid{grid-template-columns:1fr}.project-card.featured{grid-column:auto;grid-template-columns:.72fr 1fr;min-height:210px}.project-card.featured .project-image{min-height:100%}.lower{grid-template-columns:1fr}.stack-grid{grid-template-columns:repeat(2,1fr)}.workflow{grid-template-columns:1fr}.contact{grid-template-columns:1fr;background-position:65% center}.contact-form{grid-template-columns:1fr}.field.full{grid-column:auto}.footer{font-size:8px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
-
-/* EVANGELION / MANGA ART DIRECTION */
-.hero{position:relative;display:block;min-height:445px;background:#080808 url('assets/impact-panel.svg') center 43%/cover no-repeat;border:1px solid #aaa;isolation:isolate}
-.hero:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#050505 0%,rgba(5,5,5,.96) 24%,rgba(5,5,5,.65) 49%,rgba(5,5,5,.08) 100%),linear-gradient(0deg,rgba(0,0,0,.4),transparent 45%)}
-.hero-copy{width:min(650px,60%);min-height:445px;padding:72px 4.2% 52px;display:flex;flex-direction:column;justify-content:center;background:linear-gradient(90deg,rgba(0,0,0,.35),transparent)}
-.hero h1{font-family:var(--mono);font-weight:400;letter-spacing:-.09em;text-shadow:0 2px 12px #000}
-.art{display:none}
-.panel,.status-band>.panel,.contact{border-color:#888;outline:1px solid #242424;outline-offset:-5px}
-.panel:after,.contact:after{content:"";position:absolute;right:0;top:0;width:30px;height:18px;background:repeating-linear-gradient(135deg,#ddd 0 3px,transparent 3px 6px);opacity:.75;pointer-events:none}
-.panel-title{letter-spacing:.035em}
-.slashes{width:28px;height:12px;transform:skew(-18deg)}
-.about{background:#080808 url('assets/portrait-fragment.svg') right center/48% auto no-repeat;min-height:270px}
-.about:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#090909 0%,#090909 48%,rgba(9,9,9,.25) 100%);pointer-events:none}
-.about-content{max-width:57%}
-.face{display:none}
-.service{clip-path:polygon(0 0,calc(100% - 12px) 0,100% 12px,100% 100%,0 100%)}
-.feature{border-color:#888}
-.project-image{background:#090909 url('assets/impact-panel.svg') center/cover no-repeat;filter:grayscale(1)}
-.project-image:after{display:none}
-.project-row{clip-path:polygon(0 0,calc(100% - 12px) 0,100% 12px,100% 100%,0 100%)}
-.status-band{border-bottom:1px solid #888}
-.activity{background:linear-gradient(90deg,#0b0b0b,#151010)}
-.event:before{width:9px;height:9px}
-.contact{background:#080808 url('assets/impact-panel.svg') right center/auto 180% no-repeat;position:relative}
-.contact:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#080808 0%,#080808 43%,rgba(8,8,8,.85) 67%,rgba(8,8,8,.3));pointer-events:none}
-.contact>div{position:relative;z-index:1}
-@media(max-width:780px){.hero{min-height:410px;background-position:58% center}.hero-copy{width:78%;min-height:410px;padding:48px 6%}.about-content{max-width:68%}.about{background-size:54% auto}}
-@media(max-width:540px){.hero{min-height:390px;background-position:61% center}.hero-copy{width:100%;min-height:390px;padding:42px 20px;background:linear-gradient(90deg,rgba(0,0,0,.65),rgba(0,0,0,.18))}.about{background-position:right bottom;background-size:66% auto}.about-content{max-width:75%}.contact{background-position:65% center}}
-
-/* RECONSTRUÇÃO FIEL DA REFERÊNCIA NERV */
-:root{--bg:#050505;--panel:#080808;--line:#777;--white:#eee;--red:#d71924;--mono:"IBM Plex Mono",monospace;--sans:"IBM Plex Mono",monospace}
-body{background:#050505;font-family:var(--mono);font-size:12px}
-.wrap{width:min(1180px,calc(100% - 28px))}
-.top{background:#050505;border-bottom:1px solid #777}
-.nav{height:54px;font-size:10px;letter-spacing:0}
-.brand{font-size:16px;font-weight:400}
-.mark{width:30px;height:30px}
-.hero{min-height:360px;height:360px;background-position:center 48%;background-size:cover;border-color:#888}
-.hero:before{background:linear-gradient(90deg,#050505 0%,rgba(5,5,5,.96) 28%,rgba(5,5,5,.64) 48%,rgba(5,5,5,.03) 78%),linear-gradient(0deg,rgba(0,0,0,.28),transparent 55%)}
-.hero-copy{width:54%;min-height:360px;padding:38px 3% 34px;justify-content:center}
-.eyebrow{font-size:10px;letter-spacing:.05em}
-.hero h1{font-size:clamp(54px,7vw,76px);letter-spacing:-.07em;margin:12px 0 8px}
-.role{font-size:16px;margin-bottom:16px}
-.intro{font-size:12px;line-height:1.55;max-width:380px;color:#ddd}
-.btn{font-size:10px;padding:9px 12px;border-color:#aaa}
-.btn.red{background:transparent;color:var(--red);border:1px solid var(--red)}
-.status-band{grid-template-columns:1fr 235px;gap:10px;padding:10px 0}
-.panel{background:#070707;border-color:#777;padding:14px}
-.panel-title{font-size:12px;margin-bottom:12px}
-.systems{grid-template-columns:repeat(4,1fr);gap:8px}
-.system{font-size:10px}
-.system small{font-size:9px}
-.activity{border-left:2px solid var(--red)}
-.grid{grid-template-columns:1.2fr .8fr;gap:10px;margin-top:8px}
-.about{min-height:245px;background-size:auto 125%;background-position:right center}
-.about:before{background:linear-gradient(90deg,#080808 0%,#080808 48%,rgba(8,8,8,.2) 100%)}
-.about-content{max-width:55%}
-.about p{font-size:11px;line-height:1.65}
-.service-grid{gap:5px}
-.service{min-height:94px;font-size:10px;border-color:#777}
-.symbol{font-size:23px}
-main.wrap{display:grid;grid-template-columns:1.2fr .8fr;column-gap:10px;row-gap:0;align-content:start}
-main.wrap>.hero,main.wrap>.status-band,main.wrap>.grid,main.wrap>.contact,main.wrap>.footer{grid-column:1/-1}
-main.wrap>.projects{grid-column:1;grid-row:4;margin-top:8px;min-width:0}
-main.wrap>.lower{display:contents}
-main.wrap>.lower>.panel:first-child{grid-column:2;grid-row:4;margin-top:8px;min-height:220px}
-main.wrap>.lower>.github{display:none}
-.project-grid{grid-template-columns:1fr 1fr;gap:7px}
-.feature{grid-template-columns:.7fr 1fr;min-height:165px}
-.project-info{padding:11px}
-.project-info h3{font-size:15px}
-.project-info p{font-size:10px;line-height:1.45}
-.tag{font-size:8px;padding:4px}
-.project-row{padding:10px;font-size:10px}
-.timeline{margin-top:8px;padding-left:18px}
-.event{padding-bottom:13px}
-.event time{font-size:9px}
-.event p{font-size:9px;line-height:1.4}
-.contact{margin-top:8px;padding:18px;grid-template-columns:.85fr 1.15fr;min-height:150px}
-.contact h2{font-size:24px}
-.contact p{font-size:10px}
-.contact-links a{padding:10px 4px;font-size:10px}
-.footer{margin-top:8px;padding:12px 0 18px;font-size:8px}
-.panel,.status-band>.panel,.contact{outline:1px solid #292929;outline-offset:-4px}
-@media(max-width:780px){
- main.wrap{display:block}
- .hero{height:390px;min-height:390px;background-position:58% center}
- .hero-copy{width:72%;min-height:390px;padding:42px 5%}
- .status-band{grid-template-columns:1fr}
- .grid{grid-template-columns:1fr}
- .about{min-height:245px}
- .projects{margin-top:8px}
- .lower{display:block}
- .lower>.panel:first-child{margin-top:8px}
- .lower>.github{display:none}
-}
-@media(max-width:540px){
- .wrap{width:calc(100% - 14px)}
- .nav{height:50px}
- .brand{font-size:13px}
- .navlinks{gap:7px}
- .navlinks a{font-size:7px}
- .navlinks a:nth-child(3){display:none}
- .hero{height:365px;min-height:365px;background-position:62% center}
- .hero-copy{width:100%;min-height:365px;padding:35px 18px;background:linear-gradient(90deg,rgba(0,0,0,.82),rgba(0,0,0,.2))}
- .hero h1{font-size:53px}
- .systems{grid-template-columns:1fr 1fr}
- .about{background-size:auto 100%}
- .about-content{max-width:74%}
- .project-grid{grid-template-columns:1fr}
- .feature{min-height:160px}
- .contact{grid-template-columns:1fr}
-}
-
-
-/* ORIGINAL IMAGE CROPS FROM THE USER'S REFERENCE SCREENSHOT */
-.hero{background-image:url('assets/reference-hero.svg')!important;background-position:right center!important;background-size:auto 100%!important;background-repeat:no-repeat!important}
-.about{background-image:url('assets/reference-portrait.svg')!important;background-size:auto 112%!important;background-position:right center!important}
-.about:before{background:linear-gradient(90deg,#080808 0%,#080808 40%,rgba(8,8,8,.2) 100%)!important}
-.project-image{background-image:url('assets/reference-project.svg')!important;background-position:center!important;background-size:cover!important;filter:grayscale(1)}
-main.wrap>.lower>.panel:first-child{background-image:linear-gradient(90deg,#080808 0%,rgba(8,8,8,.9) 45%,rgba(8,8,8,.05) 100%),url('assets/reference-timeline.svg')!important;background-position:center,right center!important;background-size:cover,auto 100%!important;background-repeat:no-repeat!important}
-.contact{background-image:linear-gradient(90deg,#080808 0%,#080808 39%,rgba(8,8,8,.72) 65%,rgba(8,8,8,.06) 100%),url('assets/reference-contact.svg')!important;background-position:center,right center!important;background-size:cover,auto 100%!important;background-repeat:no-repeat!important}
-@media(max-width:780px){.hero{background-position:60% center!important}.about{background-size:auto 100%!important}.contact{background-position:center,right center!important}}
-@media(max-width:540px){.about{background-size:auto 95%!important}.contact{background-size:cover,auto 85%!important}}
-
-
-/* Crop alignment: keep each screenshot fragment in its original panel */
-.hero{background-position:right center!important;background-size:auto 100%!important;background-repeat:no-repeat!important}
-.about{background-position:right center!important;background-size:auto 100%!important;background-repeat:no-repeat!important}
-.project-image{background-position:center!important;background-size:cover!important}
-main.wrap>.lower>.panel:first-child{background-position:center,right center!important;background-size:cover,auto 100%!important}
-.contact{background-position:center,right center!important;background-size:cover,auto 100%!important}
-@media(max-width:780px){.hero{background-size:auto 100%!important;background-position:right center!important}}
-@media(max-width:540px){.hero{background-size:auto 100%!important;background-position:right center!important}.about{background-size:auto 100%!important}}
-
-</style></head><body>
-<header class="top"><nav class="nav wrap"><a class="brand" href="#inicio"><span class="mark"></span>Patrecokkj</a><div class="navlinks"><a href="#inicio">Início</a><a href="#projetos">Projetos</a><a href="#sistemas">Sistemas</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a></div><span class="online">ONLINE <i></i></span></nav></header>
+</style>
+</head>
+<body>
+<header class="top"><nav class="nav wrap">
+<a class="brand" href="#inicio"><span class="mark"></span>Patrecokkj</a>
+<div class="navlinks" id="navlinks"><a href="#inicio">Início</a><a href="#projetos">Projetos</a><a href="#servicos">Serviços</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a></div>
+<span class="online">ONLINE <i></i></span><button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">MENU ☰</button>
+</nav></header>
 <main class="wrap">
-<section class="hero" id="inicio"><div class="hero-copy"><div class="eyebrow">NERV. <b>///</b> PERSONAL PORTFOLIO</div><h1>Patrecokkj</h1><p class="role">Desenvolvedor & Entusiasta de Tecnologia</p><p class="intro">Automação, desenvolvimento e soluções digitais para tornar o seu dia mais eficiente.</p><div class="actions"><a class="btn red" href="#projetos">[&gt;] EXPLORE O PORTFÓLIO</a><a class="btn" href="https://github.com/PatrecoXD" target="_blank" rel="noopener">GITHUB ↗</a></div></div><div class="art" aria-hidden="true"></div></section>
-<section class="status-band"><div class="panel"><div class="panel-title"><span class="slashes"></span> STATUS DOS SERVIÇOS</div><div class="systems"><div class="system"><i class="dot"></i><span>PatrecoBot<small>Online</small></span></div><div class="system"><i class="dot"></i><span>FluxoPTX<small>Online</small></span></div><div class="system"><i class="dot"></i><span>ClipFlow<small>EM DESENVOLVIMENTO</small></span></div><div class="system"><i class="dot"></i><span>QR Fácil<small>Online</small></span></div></div></div><aside class="panel activity"><div class="panel-title">ÚLTIMA ATIVIDADE</div><strong>30/11/2026 - 22:48</strong><p>+ADV Executado com sucesso.</p></aside></section>
-<div class="grid"><section class="panel about reveal" id="sobre"><div class="about-content"><div class="panel-title"><span class="slashes"></span> SOBRE MIM</div><p>Olá, me chamo Patrick Victor, e sou desenvolvedor apaixonado por tecnologia, automação e sistemas.</p><p>Sempre buscando aprender, evoluir e criar soluções que realmente façam a diferença.</p><p class="motto">FOCO. EVOLUÇÃO. RESULTADO.</p></div><div class="face"></div></section>
-<section class="panel reveal" id="sistemas"><div class="panel-title"><span class="slashes"></span> SERVIÇOS</div><div class="service-grid"><div class="service"><span class="symbol">⚙</span>Automação<br>de processos</div><div class="service"><span class="symbol">▤</span>Dashboards<br>e relatórios</div><div class="service"><span class="symbol">⌘</span>Bots e<br>integrações</div><div class="service"><span class="symbol">&lt;/&gt;</span>Desenvolvimento<br>web</div><div class="service"><span class="symbol">▣</span>Consultoria<br>Técnica</div><div class="service"><span class="symbol">◇</span>Projetos<br>personalizados</div></div></section></div>
-<section class="panel projects reveal" id="projetos"><div class="section-head"><div class="panel-title"><span class="slashes"></span> PROJETOS EM DESTAQUE</div><span class="meta"> </span></div><div class="project-grid"><article class="feature"><div class="project-image"></div><div class="project-info"><h3>PatrecoBot</h3><p>Bot de WhatsApp para automatizar consultas, relatórios e rotinas operacionais, com integrações e painéis de acompanhamento.</p><div class="tags"><span class="tag">NODE.JS</span><span class="tag">PUPPETEER</span><span class="tag">AUTOMAÇÃO</span></div><a class="link" href="https://github.com/PatrecoXD" target="_blank" rel="noopener">VER PERFIL / PROJETO ↗</a></div></article><div class="project-list"><a class="project-row" href="https://clip-flow-ten.vercel.app/" target="_blank" rel="noopener"><span>ClipFlow<small>VÍDEO · WEB APP</small></span><b>›</b></a><a class="project-row" href="https://qrcodegenerate-one.vercel.app/" target="_blank" rel="noopener"><span>QR Fácil<small>UTILITÁRIO · WEB</small></span><b>›</b></a><a class="project-row" href="#contato"><span>FluxoPTX<small>AUTOMAÇÃO · PROJETO SOB CONSULTA</small></span><b>›</b></a><a class="project-row" href="#contato"><span>Gerador AS-BUILT<small>PYTHON · PROJETO SOB CONSULTA</small></span><b>›</b></a></div></div></section>
-<div class="lower"><section class="panel reveal"><div class="panel-title"><span class="slashes"></span> LINHA DO TEMPO</div><div class="timeline"><div class="event"><time>2026 // AUTOMAÇÃO</time><p>Evolução do PatrecoBot, relatórios e dashboards.</p></div><div class="event"><time>2026 // PRODUTOS</time><p>Desenvolvimento de ClipFlow e FluxoPTX.</p></div><div class="event"><time>2025 // FERRAMENTAS</time><p>Projetos Python para documentação e produtividade.</p></div><div class="event"><time>ONGOING</time><p>Aprendizado contínuo em JavaScript, Python e web.</p></div></div></section>
-<section class="panel github reveal"><div><div class="panel-title"><span class="slashes"></span> GITHUB // LIVE ARCHIVE</div><div class="count" id="repo-count">—</div><p>Repositórios públicos do perfil <b>PatrecoXD</b>. Os dados são carregados da API pública do GitHub.</p><div class="stats"><div><strong id="stars">—</strong>STARS</div><div><strong id="forks">—</strong>FORKS</div></div><div class="repos" id="repos"><div class="repo"><span>CARREGANDO REPOSITÓRIOS...</span><span>SYNC</span></div></div></div><a class="link" href="https://github.com/PatrecoXD" target="_blank" rel="noopener">ABRIR GITHUB ↗</a></section></div>
-<section class="contact reveal" id="contato"><div><div class="eyebrow">ESTABLISH CONNECTION // 06</div><h2>VAMOS CONSTRUIR<br>ALGO NOVO?</h2><p>Tem uma ideia, um processo para automatizar ou um projeto digital em mente? Entre em contato.</p></div><div class="contact-links"><a href="https://github.com/PatrecoXD" target="_blank" rel="noopener"><span>GITHUB</span><span>↗</span></a><a href="https://www.linkedin.com/in/patrickvictor1102/" target="_blank" rel="noopener"><span>LINKEDIN</span><span>↗</span></a><a href="https://www.linkedin.com/in/patrickvictor1102/" target="_blank" rel="noopener"><span>CONTATO VIA LINKEDIN</span><span>↗</span></a></div></section>
-<footer class="footer"><span>Patrecokkj © 2026 — Todos os direitos reservados.</span><span>IBOTIRAMA · BAHIA · BRAZIL</span><span>Desenvolvido com <em>♥</em> e muito código. ///</span></footer></main>
+<section class="hero" id="inicio"><div class="hero-copy">
+<div class="eyebrow">NERV. <b>///</b> PERSONAL PORTFOLIO</div><h1>Patrecokkj</h1>
+<p class="role">Desenvolvedor &amp; Entusiasta de Tecnologia</p>
+<p class="intro">Automação, desenvolvimento e soluções digitais para transformar tarefas complexas em processos mais simples, organizados e eficientes.</p>
+<div class="actions"><a class="btn red" href="#projetos">[&gt;] EXPLORE O PORTFÓLIO</a><a class="btn" href="https://github.com/PatrecoXD" target="_blank" rel="noopener">GITHUB ↗</a></div>
+</div><div class="hero-note">また、会えるよ…</div></section>
+<section class="status-band" id="status"><div class="panel"><div class="panel-title"><span class="slashes"></span> STATUS DOS SERVIÇOS</div>
+<div class="systems">
+<a class="system" href="https://github.com/PatrecoXD" target="_blank" rel="noopener"><i class="dot"></i><span class="system-name">PatrecoBot<small>Online</small></span></a>
+<a class="system" href="#projetos" data-contact="PSTC Dashboard"><i class="dot"></i><span class="system-name">PSTC Dashboard<small>Online</small></span></a>
+<a class="system" href="#projetos" data-contact="PCCM Dashboard"><i class="dot"></i><span class="system-name">PCCM Dashboard<small>Online</small></span></a>
+<a class="system" href="https://clip-flow-ten.vercel.app/" target="_blank" rel="noopener"><i class="dot"></i><span class="system-name">ClipFlow<small>Online</small></span></a>
+</div></div>
+<aside class="panel activity"><div class="panel-title"><span class="slashes"></span> ÚLTIMA ATIVIDADE</div><strong>30/11/2026 — 22:48</strong><p>+ADV executado com sucesso. Dashboards e automações atualizados.</p></aside></section>
+<div class="section-grid">
+<section class="panel about reveal" id="sobre"><div class="about-content"><div class="panel-title"><span class="slashes"></span> SOBRE MIM</div>
+<p>Olá, sou Patrick Victor, desenvolvedor independente de Ibotirama — Bahia. Gosto de tecnologia, automação e sistemas que resolvem problemas reais.</p>
+<p>Minha experiência com rotinas de produção e administração me ajuda a identificar tarefas repetitivas e transformá-las em soluções digitais práticas.</p>
+<p class="motto">FOCO. EVOLUÇÃO. RESULTADO.</p></div></section>
+<section class="panel reveal" id="servicos"><div class="panel-title"><span class="slashes"></span> SERVIÇOS</div><div class="service-grid">
+<a class="service" href="#formulario" data-contact="Automação de processos"><span class="symbol">⚙</span>Automação<br>de Processos</a>
+<a class="service" href="#formulario" data-contact="Dashboards e relatórios"><span class="symbol">▤</span>Dashboards e<br>Relatórios</a>
+<a class="service" href="#formulario" data-contact="Bots e integrações"><span class="symbol">⌘</span>Bots e<br>Integrações</a>
+<a class="service" href="#formulario" data-contact="Desenvolvimento web"><span class="symbol">&lt;/&gt;</span>Desenvolvimento<br>Web</a>
+<a class="service" href="#formulario" data-contact="Consultoria técnica"><span class="symbol">▣</span>Consultoria<br>Técnica</a>
+<a class="service" href="#formulario" data-contact="Projeto personalizado"><span class="symbol">◇</span>Projetos<br>Personalizados</a>
+</div></section></div>
+<section class="panel section reveal" id="projetos"><div class="section-head"><div class="panel-title"><span class="slashes"></span> PROJETOS EM DESTAQUE</div><span class="meta">PORTFÓLIO // 2026</span></div>
+<div class="filters" aria-label="Filtrar projetos"><button class="filter active" data-filter="all">TODOS</button><button class="filter" data-filter="automation">AUTOMAÇÃO</button><button class="filter" data-filter="dashboard">DASHBOARDS</button><button class="filter" data-filter="web">WEB</button><button class="filter" data-filter="desktop">DESKTOP</button></div>
+<div class="project-grid">
+<article class="project-card featured" data-category="automation dashboard"><div class="project-image"></div><div class="project-info"><div class="project-top"><h3>PatrecoBot</h3><span class="status-pill">ONLINE</span></div><p>Assistente de WhatsApp com comandos, relatórios operacionais, automações e integrações para agilizar rotinas de trabalho.</p><div class="tags"><span class="tag">NODE.JS</span><span class="tag">JAVASCRIPT</span><span class="tag">WHATSAPP WEB</span><span class="tag">PUPPETEER</span></div><div class="project-actions"><a class="project-link" href="https://github.com/PatrecoXD" target="_blank" rel="noopener">VER PROJETO ↗</a><a class="project-link" href="#formulario" data-contact="PatrecoBot">SOLICITAR DEMONSTRAÇÃO</a></div></div></article>
+<article class="project-card" data-category="dashboard"><div class="project-info"><div class="project-top"><h3>PSTC Dashboard</h3><span class="status-pill">ONLINE</span></div><p>Painel de acompanhamento e visualização de dados operacionais, com indicadores e relatórios.</p><div class="tags"><span class="tag">DASHBOARD</span><span class="tag">GOOGLE SHEETS</span></div><div class="project-actions"><a class="project-link" href="#formulario" data-contact="PSTC Dashboard">DETALHES ↗</a></div></div></article>
+<article class="project-card" data-category="dashboard"><div class="project-info"><div class="project-top"><h3>PCCM Dashboard</h3><span class="status-pill">ONLINE</span></div><p>Dashboard de acompanhamento de desempenho, dados e indicadores de equipes.</p><div class="tags"><span class="tag">DASHBOARD</span><span class="tag">RELATÓRIOS</span></div><div class="project-actions"><a class="project-link" href="#formulario" data-contact="PCCM Dashboard">DETALHES ↗</a></div></div></article>
+<article class="project-card" data-category="web"><div class="project-info"><div class="project-top"><h3>ClipFlow</h3><span class="status-pill">ONLINE</span></div><p>Aplicação web para fluxo de vídeos e preparação de conteúdo em diferentes formatos.</p><div class="tags"><span class="tag">VITE</span><span class="tag">FASTAPI</span><span class="tag">WEB</span></div><div class="project-actions"><a class="project-link" href="https://clip-flow-ten.vercel.app/" target="_blank" rel="noopener">ABRIR APLICAÇÃO ↗</a></div></div></article>
+<article class="project-card" data-category="automation"><div class="project-info"><div class="project-top"><h3>FluxoPTX</h3><span class="status-pill">EM EVOLUÇÃO</span></div><p>Iniciativa de automação e soluções digitais para simplificar processos de pequenos negócios.</p><div class="tags"><span class="tag">AUTOMAÇÃO</span><span class="tag">PRODUTIVIDADE</span></div><div class="project-actions"><a class="project-link" href="#formulario" data-contact="FluxoPTX">SAIBA MAIS ↗</a></div></div></article>
+<article class="project-card" data-category="desktop"><div class="project-info"><div class="project-top"><h3>Gerador AS-BUILT</h3><span class="status-pill">EM EVOLUÇÃO</span></div><p>Ferramenta desktop em Python para gerar documentação técnica e organizar evidências.</p><div class="tags"><span class="tag">PYTHON</span><span class="tag">CUSTOMTKINTER</span><span class="tag">PDF</span></div><div class="project-actions"><a class="project-link" href="#formulario" data-contact="Gerador AS-BUILT">SAIBA MAIS ↗</a></div></div></article>
+<article class="project-card" data-category="web"><div class="project-info"><div class="project-top"><h3>QR Fácil</h3><span class="status-pill">ONLINE</span></div><p>Utilitário web para geração rápida de QR Codes.</p><div class="tags"><span class="tag">WEB</span><span class="tag">VERCEL</span></div><div class="project-actions"><a class="project-link" href="https://qrcodegenerate-one.vercel.app/" target="_blank" rel="noopener">ABRIR APLICAÇÃO ↗</a></div></div></article>
+</div></section>
+<div class="lower">
+<section class="panel reveal"><div class="panel-title"><span class="slashes"></span> LINHA DO TEMPO</div><div class="timeline">
+<div class="event"><time>30/11/2026</time><p>+ADV e +PSTC atualizados.</p></div>
+<div class="event"><time>27/11/2026</time><p>Relatórios de equipes e serviços (GR032).</p></div>
+<div class="event"><time>24/11/2026</time><p>Melhorias e novas rotinas no PatrecoBot.</p></div>
+<div class="event"><time>20/11/2026</time><p>Implementação do dashboard CCM.</p></div>
+<div class="event"><time>2025 — 2026</time><p>Projetos de automação, produtividade e desenvolvimento web.</p></div>
+</div></section>
+<section class="panel github reveal"><div><div class="panel-title"><span class="slashes"></span> GITHUB // LIVE ARCHIVE</div><div class="count" id="repo-count">—</div><p>Repositórios públicos do perfil <b>PatrecoXD</b>. Estatísticas e projetos recentes carregados diretamente da API pública do GitHub.</p><div class="stats"><div><strong id="stars">—</strong>STARS</div><div><strong id="forks">—</strong>FORKS</div></div><div class="repos" id="repos"><div class="repo"><span>CARREGANDO REPOSITÓRIOS...</span><span>SYNC</span></div></div></div><a class="project-link" href="https://github.com/PatrecoXD" target="_blank" rel="noopener">ABRIR GITHUB ↗</a></section>
+</div>
+<section class="panel section reveal"><div class="panel-title"><span class="slashes"></span> TECNOLOGIAS & FERRAMENTAS</div><div class="stack-grid">
+<div class="stack-item"><strong>JAVASCRIPT</strong><span>Scripts, integrações e aplicações web.</span></div><div class="stack-item"><strong>PYTHON</strong><span>Automação, ferramentas desktop e dados.</span></div><div class="stack-item"><strong>NODE.JS</strong><span>Bots, serviços e rotinas automatizadas.</span></div><div class="stack-item"><strong>APIs & WEB</strong><span>Integração de sistemas e aplicações.</span></div><div class="stack-item"><strong>GOOGLE SHEETS</strong><span>Planilhas, relatórios e organização de dados.</span></div><div class="stack-item"><strong>EXCEL</strong><span>Controle, análise e produtividade.</span></div><div class="stack-item"><strong>PUPPETEER</strong><span>Automação de navegador e tarefas web.</span></div><div class="stack-item"><strong>GIT & GITHUB</strong><span>Versionamento, colaboração e deploy.</span></div>
+</div></section>
+<section class="panel section reveal"><div class="panel-title"><span class="slashes"></span> COMO EU TRANSFORMO UMA IDEIA EM SOLUÇÃO</div><div class="workflow">
+<div class="step"><span class="step-number">01 // ENTENDER</span><h3>Mapear o problema</h3><p>Entender a rotina, identificar gargalos e definir o que precisa ser simplificado.</p></div>
+<div class="step"><span class="step-number">02 // CONSTRUIR</span><h3>Desenvolver a solução</h3><p>Criar automações, integrações, painéis ou ferramentas adequadas ao processo.</p></div>
+<div class="step"><span class="step-number">03 // EVOLUIR</span><h3>Testar e melhorar</h3><p>Validar o resultado, corrigir falhas e evoluir a ferramenta conforme a necessidade.</p></div>
+</div></section>
+<section class="contact reveal" id="contato"><div><div class="eyebrow">ESTABLISH CONNECTION // 06</div><h2>VAMOS CONSTRUIR<br>ALGO NOVO?</h2><p>Tem uma ideia, um processo para automatizar ou um projeto digital em mente? Abra o formulário e me conte o que precisa.</p><button class="btn red" id="openForm" type="button">ABRIR FORMULÁRIO →</button></div>
+<div class="contact-links"><a href="https://wa.me/?text=Ol%C3%A1%2C%20vim%20pelo%20portf%C3%B3lio%20Patrecokkj." target="_blank" rel="noopener"><span>WHATSAPP</span><span>↗</span></a><a href="https://github.com/PatrecoXD" target="_blank" rel="noopener"><span>GITHUB</span><span>↗</span></a><a href="https://www.linkedin.com/in/patrickvictor1102/" target="_blank" rel="noopener"><span>LINKEDIN</span><span>↗</span></a></div></section>
+<section class="panel form-panel" id="formulario"><div class="panel-title"><span class="slashes"></span> FORMULÁRIO DE CONTATO</div><form class="contact-form" id="contactForm">
+<div class="field"><label for="name">Seu nome</label><input id="name" name="name" required placeholder="Como posso te chamar?"></div>
+<div class="field"><label for="reply">Seu contato</label><input id="reply" name="reply" required placeholder="WhatsApp ou e-mail"></div>
+<div class="field full"><label for="subject">Assunto</label><select id="subject" name="subject"><option value="Novo projeto">Novo projeto</option><option>Automação de processos</option><option>Dashboard ou relatório</option><option>Bot ou integração</option><option>Desenvolvimento web</option><option>Consultoria técnica</option><option>Outro assunto</option></select></div>
+<div class="field full"><label for="message">Conte um pouco sobre sua ideia</label><textarea id="message" name="message" required placeholder="Descreva o que você precisa..."></textarea></div>
+<div class="field full"><button class="btn red" type="submit">CONTINUAR PELO WHATSAPP ↗</button></div>
+</form></section>
+<footer class="footer"><span>Patrecokkj © 2026 — Todos os direitos reservados.</span><span>IBOTIRAMA · BAHIA · BRASIL</span><span>DESENVOLVIDO COM <em>♥</em> E MUITO CÓDIGO. ///</span></footer>
+</main>
+<button class="back-top" id="backTop" aria-label="Voltar ao topo">↑</button>
 <script>
-const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}}),{threshold:.08});document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
-async function github(){const count=document.getElementById('repo-count'),stars=document.getElementById('stars'),forks=document.getElementById('forks'),list=document.getElementById('repos');try{const res=await fetch('https://api.github.com/users/PatrecoXD/repos?per_page=100&sort=updated');if(!res.ok)throw Error();const repos=(await res.json()).filter(r=>!r.fork);count.textContent=String(repos.length).padStart(2,'0');stars.textContent=repos.reduce((n,r)=>n+r.stargazers_count,0);forks.textContent=repos.reduce((n,r)=>n+r.forks_count,0);list.replaceChildren();repos.slice(0,4).forEach(r=>{const a=document.createElement('a');a.className='repo';a.href=r.html_url;a.target='_blank';a.rel='noopener';const n=document.createElement('span');n.textContent=r.name.toUpperCase();const l=document.createElement('span');l.textContent=r.language||'SOURCE';a.append(n,l);list.append(a)})}catch{count.textContent='—';stars.textContent='—';forks.textContent='—';list.textContent='GITHUB TEMPORARIAMENTE INDISPONÍVEL.'}}github();
-</script></body></html>
+const $=s=>document.querySelector(s);
+const $$=s=>[...document.querySelectorAll(s)];
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}}),{threshold:.08});
+$$('.reveal').forEach(el=>observer.observe(el));
+$('#menuToggle').addEventListener('click',()=>$('#navlinks').classList.toggle('open'));
+$$('#navlinks a').forEach(a=>a.addEventListener('click',()=>$('#navlinks').classList.remove('open')));
+$('#backTop').addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+window.addEventListener('scroll',()=>$('#backTop').classList.toggle('show',window.scrollY>500),{passive:true});
+$$('.filter').forEach(btn=>btn.addEventListener('click',()=>{
+ $$('.filter').forEach(b=>b.classList.toggle('active',b===btn));
+ const filter=btn.dataset.filter;
+ $$('.project-card').forEach(card=>card.hidden=filter!=='all'&&!card.dataset.category.split(' ').includes(filter));
+}));
+function openContact(subject){
+ const form=$('#formulario');form.classList.add('open');$('#subject').value=subject||'Novo projeto';form.scrollIntoView({behavior:'smooth',block:'center'});
+}
+$$('[data-contact]').forEach(el=>el.addEventListener('click',()=>openContact(el.dataset.contact)));
+$('#openForm').addEventListener('click',()=>openContact('Novo projeto'));
+$('#contactForm').addEventListener('submit',e=>{
+ e.preventDefault();const d=new FormData(e.currentTarget);
+ const message=['Olá! Vim pelo portfólio Patrecokkj.','Nome: '+d.get('name'),'Contato: '+d.get('reply'),'Assunto: '+d.get('subject'),'Mensagem: '+d.get('message')].join('\n');
+ window.open('https://wa.me/?text='+encodeURIComponent(message),'_blank','noopener');
+});
+async function github(){
+ const count=$('#repo-count'),stars=$('#stars'),forks=$('#forks'),list=$('#repos');
+ try{
+  const res=await fetch('https://api.github.com/users/PatrecoXD/repos?per_page=100&sort=updated');
+  if(!res.ok)throw Error('GitHub API indisponível');
+  const repos=(await res.json()).filter(r=>!r.fork);
+  count.textContent=String(repos.length).padStart(2,'0');
+  stars.textContent=repos.reduce((n,r)=>n+r.stargazers_count,0);
+  forks.textContent=repos.reduce((n,r)=>n+r.forks_count,0);
+  list.replaceChildren();
+  repos.slice(0,5).forEach(r=>{
+   const a=document.createElement('a');a.className='repo';a.href=r.html_url;a.target='_blank';a.rel='noopener';
+   const n=document.createElement('span');n.textContent=r.name.toUpperCase();
+   const l=document.createElement('span');l.textContent=r.language||'SOURCE';
+   a.append(n,l);list.append(a);
+  });
+ }catch{count.textContent='—';stars.textContent='—';forks.textContent='—';list.textContent='GITHUB TEMPORARIAMENTE INDISPONÍVEL.'}
+}
+github();
+</script>
+</body></html>
